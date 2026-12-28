@@ -1,0 +1,19 @@
+zone,place_in_zone,district,state,place_in_india,payments_per_merchant_day
+Central,1,Raigarh,Chhattisgarh,64,15.4
+Central,2,Jashpur,Chhattisgarh,92,13.5
+Central,3,Korba,Chhattisgarh,110,12.9
+East,1,Jharsuguda,Odisha,9,21.4
+East,2,Malkangiri,Odisha,39,16.9
+East,3,Sambalpur,Odisha,40,16.9
+North,1,Jaisalmer,Rajasthan,42,16.8
+North,2,Barmer,Rajasthan,95,13.5
+North,3,Balotra,Rajasthan,99,13.4
+North East,1,East Khasi Hills,Meghalaya,163,10.9
+North East,2,Itanagar Capital Complex,Arunachal Pradesh,175,10.4
+North East,3,Sribhumi,Assam,269,8.2
+South,1,West Godavari,Andhra Pradesh,1,26.6
+South,2,Hassan,Karnataka,3,23.2
+South,3,Tirupati,Andhra Pradesh,5,21.7
+West,1,South Goa,Goa,43,16.7
+West,2,North Goa,Goa,51,16.2
+West,3,Solapur,Maharashtra,80,14.3

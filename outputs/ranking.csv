@@ -1,0 +1,9 @@
+rule,from,districts,rank_correlation,inside_states,of_first_100_still_there,merchants_growth_first_100,merchants_growth_all
+Payments per merchant,2022 Q3,460,0.91972,0.83552,89,0.51264,0.54377
+Users per merchant,2022 Q3,460,0.88387,0.84043,74,0.74839,0.54377
+Payments per merchant,2023 Q3,528,0.96437,0.90297,89,0.39719,0.39662
+Users per merchant,2023 Q3,528,0.92869,0.9175,79,0.51822,0.39662
+Payments per merchant,2024 Q3,555,0.98639,0.96098,88,0.22123,0.21997
+Users per merchant,2024 Q3,555,0.96763,0.96259,89,0.28231,0.21997
+Payments per merchant,2025 Q3,584,0.99462,0.98599,93,0.10065,0.093017
+Users per merchant,2025 Q3,584,0.98312,0.98478,93,0.121,0.093017

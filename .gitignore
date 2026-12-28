@@ -1,0 +1,3 @@
+data/raw/pulse/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,33 @@
+{
+  "name": "Merchant growth",
+  "dataColors": [
+    "#008F95",
+    "#B04A5A",
+    "#8FC6C8",
+    "#B3BBBD",
+    "#5E676A",
+    "#A9D5D6",
+    "#0C6A70",
+    "#D795A0"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#26292B",
+  "tableAccent": "#0C4A50",
+  "good": "#008F95",
+  "bad": "#B04A5A",
+  "neutral": "#B3BBBD",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#26292B"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0C4A50"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#26292B"
+    }
+  }
+}

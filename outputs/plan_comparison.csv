@@ -1,0 +1,37 @@
+where,people,rule,districts,new_merchants,payments_per_merchant_day,states,largest_state,share_of_largest_state
+Outside the big cities,500,Most payments per merchant,17,84000,21.062,4,Andhra Pradesh,0.74964
+Outside the big cities,500,Most users per merchant,48,84000,13.237,13,Gujarat,0.25957
+Outside the big cities,500,Spread evenly,589,84000,8.0413,29,Uttar Pradesh,0.18598
+Outside the big cities,1000,Most payments per merchant,30,1.68e+05,19.376,4,Andhra Pradesh,0.73043
+Outside the big cities,1000,Most users per merchant,81,1.68e+05,12.87,19,Gujarat,0.1987
+Outside the big cities,1000,Spread evenly,589,1.68e+05,8.0413,29,Uttar Pradesh,0.18598
+Outside the big cities,2000,Most payments per merchant,65,3.36e+05,17.631,7,Andhra Pradesh,0.53537
+Outside the big cities,2000,Most users per merchant,125,3.36e+05,11.958,22,Gujarat,0.14471
+Outside the big cities,2000,Spread evenly,589,3.36e+05,8.0413,29,Uttar Pradesh,0.18598
+Outside the big cities,5000,Most payments per merchant,155,8.4e+05,14.64,16,Andhra Pradesh,0.24745
+Outside the big cities,5000,Most users per merchant,222,8.4e+05,10.917,25,Karnataka,0.12061
+Outside the big cities,5000,Spread evenly,589,8.4e+05,8.0413,29,Uttar Pradesh,0.18598
+Outside the big cities,10000,Most payments per merchant,280,1.68e+06,11.835,20,Maharashtra,0.15802
+Outside the big cities,10000,Most users per merchant,360,1.68e+06,10.14,28,Maharashtra,0.12616
+Outside the big cities,10000,Spread evenly,589,1.68e+06,8.0413,29,Uttar Pradesh,0.18598
+Outside the big cities,20000,Most payments per merchant,507,3.36e+06,8.7481,28,Uttar Pradesh,0.16419
+Outside the big cities,20000,Most users per merchant,554,3.36e+06,8.3847,29,Uttar Pradesh,0.16058
+Outside the big cities,20000,Spread evenly,589,3.36e+06,8.0413,29,Uttar Pradesh,0.18598
+All,500,Most payments per merchant,7,84000,22.023,3,Telangana,0.63826
+All,500,Most users per merchant,47,84000,12.831,13,Gujarat,0.19621
+All,500,Spread evenly,630,84000,8.5083,30,Uttar Pradesh,0.15605
+All,1000,Most payments per merchant,17,1.68e+05,21.086,4,Telangana,0.5256
+All,1000,Most users per merchant,79,1.68e+05,12.737,18,Gujarat,0.1987
+All,1000,Spread evenly,630,1.68e+05,8.5083,30,Uttar Pradesh,0.15605
+All,2000,Most payments per merchant,48,3.36e+05,19.36,6,Andhra Pradesh,0.43662
+All,2000,Most users per merchant,122,3.36e+05,12.023,20,Tamil Nadu,0.16123
+All,2000,Spread evenly,630,3.36e+05,8.5083,30,Uttar Pradesh,0.15605
+All,5000,Most payments per merchant,100,8.4e+05,16.782,11,Karnataka,0.31516
+All,5000,Most users per merchant,211,8.4e+05,11.285,25,Karnataka,0.13622
+All,5000,Spread evenly,630,8.4e+05,8.5083,30,Uttar Pradesh,0.15605
+All,10000,Most payments per merchant,215,1.68e+06,13.921,20,Maharashtra,0.21916
+All,10000,Most users per merchant,336,1.68e+06,10.628,28,Maharashtra,0.14208
+All,10000,Spread evenly,630,1.68e+06,8.5083,30,Uttar Pradesh,0.15605
+All,20000,Most payments per merchant,423,3.36e+06,10.627,24,Maharashtra,0.13279
+All,20000,Most users per merchant,510,3.36e+06,9.7657,30,Karnataka,0.097252
+All,20000,Spread evenly,630,3.36e+06,8.5083,30,Uttar Pradesh,0.15605

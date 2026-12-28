@@ -1,0 +1,4 @@
+comparison,districts,payments_change_percent,low,high
+"Simple chart, all districts",630,9.541,9.079,10.005
+Same district over time,460,2.834,2.057,3.617
+"Same district, same users",460,0.346,-0.293,0.989

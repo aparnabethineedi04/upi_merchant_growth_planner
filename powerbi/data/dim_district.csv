@@ -1,0 +1,791 @@
+district_id,state_id,district,what_to_do,city_area,district_and_state,job_order
+0,0,Nicobar,Too small for the list,No,"Nicobar, Andaman & Nicobar Islands",3
+1,0,North and Middle Andaman,Too small for the list,No,"North and Middle Andaman, Andaman & Nicobar Islands",3
+2,0,South Andaman,Too small for the list,No,"South Andaman, Andaman & Nicobar Islands",3
+3,1,Alluri Sitharama Raju,Sign up now,No,"Alluri Sitharama Raju, Andhra Pradesh",0
+4,1,Anakapalli,Sign up now,No,"Anakapalli, Andhra Pradesh",0
+5,1,Ananthapuramu,Sign up now,No,"Ananthapuramu, Andhra Pradesh",0
+6,1,Annamayya,Sign up now,No,"Annamayya, Andhra Pradesh",0
+7,1,Bapatla,Sign up now,No,"Bapatla, Andhra Pradesh",0
+8,1,Chittoor,Sign up now,No,"Chittoor, Andhra Pradesh",0
+9,1,Dr BR Ambedkar Konaseema,Sign up now,No,"Dr BR Ambedkar Konaseema, Andhra Pradesh",0
+10,1,East Godavari,Sign up now,No,"East Godavari, Andhra Pradesh",0
+11,1,Eluru,Sign up now,No,"Eluru, Andhra Pradesh",0
+12,1,Guntur,Sign up now,No,"Guntur, Andhra Pradesh",0
+13,1,Kakinada,Sign up now,No,"Kakinada, Andhra Pradesh",0
+14,1,Krishna,Sign up now,No,"Krishna, Andhra Pradesh",0
+15,1,Kurnool,Sign up now,No,"Kurnool, Andhra Pradesh",0
+16,1,Markapuram,Sign up now,No,"Markapuram, Andhra Pradesh",0
+17,1,NTR,Sign up now,No,"NTR, Andhra Pradesh",0
+18,1,Nandyal,Sign up now,No,"Nandyal, Andhra Pradesh",0
+19,1,Palnadu,Sign up now,No,"Palnadu, Andhra Pradesh",0
+20,1,Parvathipuram Manyam,Sign up now,No,"Parvathipuram Manyam, Andhra Pradesh",0
+21,1,Polavaram,Too small for the list,No,"Polavaram, Andhra Pradesh",3
+22,1,Prakasam,Sign up now,No,"Prakasam, Andhra Pradesh",0
+23,1,Sri Potti Sriramulu Nellore,Sign up now,No,"Sri Potti Sriramulu Nellore, Andhra Pradesh",0
+24,1,Sri Sathyasai,Sign up now,No,"Sri Sathyasai, Andhra Pradesh",0
+25,1,Srikakulam,Sign up now,No,"Srikakulam, Andhra Pradesh",0
+26,1,Tirupati,Sign up now,No,"Tirupati, Andhra Pradesh",0
+27,1,Visakhapatnam,Sign up now,No,"Visakhapatnam, Andhra Pradesh",0
+28,1,Vizianagaram,Sign up now,No,"Vizianagaram, Andhra Pradesh",0
+29,1,West Godavari,Sign up now,No,"West Godavari, Andhra Pradesh",0
+30,1,YSR Kadapa,Sign up now,No,"YSR Kadapa, Andhra Pradesh",0
+31,2,Anjaw,Too small for the list,No,"Anjaw, Arunachal Pradesh",3
+32,2,Bichom,Too small for the list,No,"Bichom, Arunachal Pradesh",3
+33,2,Changlang,Too small for the list,No,"Changlang, Arunachal Pradesh",3
+34,2,Dibang Valley,Too small for the list,No,"Dibang Valley, Arunachal Pradesh",3
+35,2,East Kameng,Too small for the list,No,"East Kameng, Arunachal Pradesh",3
+36,2,East Siang,Too small for the list,No,"East Siang, Arunachal Pradesh",3
+37,2,Itanagar Capital Complex,Sign up now,No,"Itanagar Capital Complex, Arunachal Pradesh",0
+38,2,Kamle,Too small for the list,No,"Kamle, Arunachal Pradesh",3
+39,2,Keyi Panyor,Too small for the list,No,"Keyi Panyor, Arunachal Pradesh",3
+40,2,Kra Daadi,Too small for the list,No,"Kra Daadi, Arunachal Pradesh",3
+41,2,Kurung Kumey,Too small for the list,No,"Kurung Kumey, Arunachal Pradesh",3
+42,2,Lepa Rada,Too small for the list,No,"Lepa Rada, Arunachal Pradesh",3
+43,2,Lohit,Too small for the list,No,"Lohit, Arunachal Pradesh",3
+44,2,Longding,Too small for the list,No,"Longding, Arunachal Pradesh",3
+45,2,Lower Dibang Valley,Too small for the list,No,"Lower Dibang Valley, Arunachal Pradesh",3
+46,2,Lower Siang,Too small for the list,No,"Lower Siang, Arunachal Pradesh",3
+47,2,Lower Subansiri,Too small for the list,No,"Lower Subansiri, Arunachal Pradesh",3
+48,2,Namsai,Too small for the list,No,"Namsai, Arunachal Pradesh",3
+49,2,Pakke Kessang,Too small for the list,No,"Pakke Kessang, Arunachal Pradesh",3
+50,2,Papum Pare,Too small for the list,No,"Papum Pare, Arunachal Pradesh",3
+51,2,Shi Yomi,Too small for the list,No,"Shi Yomi, Arunachal Pradesh",3
+52,2,Siang,Too small for the list,No,"Siang, Arunachal Pradesh",3
+53,2,Tawang,Too small for the list,No,"Tawang, Arunachal Pradesh",3
+54,2,Tirap,Too small for the list,No,"Tirap, Arunachal Pradesh",3
+55,2,Upper Siang,Too small for the list,No,"Upper Siang, Arunachal Pradesh",3
+56,2,Upper Subansiri,Too small for the list,No,"Upper Subansiri, Arunachal Pradesh",3
+57,2,West Kameng,Too small for the list,No,"West Kameng, Arunachal Pradesh",3
+58,2,West Siang,Too small for the list,No,"West Siang, Arunachal Pradesh",3
+59,3,Bajali,Too small for the list,No,"Bajali, Assam",3
+60,3,Baksa,Sign up later,No,"Baksa, Assam",1
+61,3,Barpeta,Sign up later,No,"Barpeta, Assam",1
+62,3,Biswanath,Sign up later,No,"Biswanath, Assam",1
+63,3,Bongaigaon,Sign up later,No,"Bongaigaon, Assam",1
+64,3,Cachar,Sign up later,No,"Cachar, Assam",1
+65,3,Charaideo,Too small for the list,No,"Charaideo, Assam",3
+66,3,Chirang,Sign up later,No,"Chirang, Assam",1
+67,3,Darrang,Sign up later,No,"Darrang, Assam",1
+68,3,Dhemaji,Find out why first,No,"Dhemaji, Assam",2
+69,3,Dhubri,Sign up later,No,"Dhubri, Assam",1
+70,3,Dibrugarh,Sign up later,No,"Dibrugarh, Assam",1
+71,3,Dima Hasao,Too small for the list,No,"Dima Hasao, Assam",3
+72,3,Goalpara,Sign up later,No,"Goalpara, Assam",1
+73,3,Golaghat,Sign up later,No,"Golaghat, Assam",1
+74,3,Hailakandi,Sign up later,No,"Hailakandi, Assam",1
+75,3,Hojai,Sign up later,No,"Hojai, Assam",1
+76,3,Jorhat,Sign up later,No,"Jorhat, Assam",1
+77,3,Kamrup,Sign up later,No,"Kamrup, Assam",1
+78,3,Kamrup Metropolitan,Sign up later,No,"Kamrup Metropolitan, Assam",1
+79,3,Karbi Anglong,Sign up later,No,"Karbi Anglong, Assam",1
+80,3,Kokrajhar,Sign up later,No,"Kokrajhar, Assam",1
+81,3,Lakhimpur,Find out why first,No,"Lakhimpur, Assam",2
+82,3,Majuli,Too small for the list,No,"Majuli, Assam",3
+83,3,Morigaon,Sign up later,No,"Morigaon, Assam",1
+84,3,Nagaon,Sign up later,No,"Nagaon, Assam",1
+85,3,Nalbari,Find out why first,No,"Nalbari, Assam",2
+86,3,Sivasagar,Sign up later,No,"Sivasagar, Assam",1
+87,3,Sonitpur,Sign up later,No,"Sonitpur, Assam",1
+88,3,South Salmara Mankachar,Too small for the list,No,"South Salmara Mankachar, Assam",3
+89,3,Sribhumi,Sign up later,No,"Sribhumi, Assam",1
+90,3,Tamulpur,Too small for the list,No,"Tamulpur, Assam",3
+91,3,Tinsukia,Sign up later,No,"Tinsukia, Assam",1
+92,3,Udalguri,Find out why first,No,"Udalguri, Assam",2
+93,3,West Karbi Anglong,Too small for the list,No,"West Karbi Anglong, Assam",3
+94,4,Araria,Sign up later,No,"Araria, Bihar",1
+95,4,Arwal,Sign up later,No,"Arwal, Bihar",1
+96,4,Aurangabad,Sign up later,No,"Aurangabad, Bihar",1
+97,4,Banka,Sign up later,No,"Banka, Bihar",1
+98,4,Begusarai,Sign up later,No,"Begusarai, Bihar",1
+99,4,Bhagalpur,Sign up later,No,"Bhagalpur, Bihar",1
+100,4,Bhojpur,Sign up later,No,"Bhojpur, Bihar",1
+101,4,Buxar,Sign up later,No,"Buxar, Bihar",1
+102,4,Darbhanga,Sign up later,No,"Darbhanga, Bihar",1
+103,4,Gaya,Sign up later,No,"Gaya, Bihar",1
+104,4,Gopalganj,Sign up later,No,"Gopalganj, Bihar",1
+105,4,Jamui,Sign up later,No,"Jamui, Bihar",1
+106,4,Jehanabad,Sign up now,No,"Jehanabad, Bihar",0
+107,4,Kaimur,Sign up later,No,"Kaimur, Bihar",1
+108,4,Katihar,Sign up later,No,"Katihar, Bihar",1
+109,4,Khagaria,Sign up later,No,"Khagaria, Bihar",1
+110,4,Kishanganj,Sign up later,No,"Kishanganj, Bihar",1
+111,4,Lakhisarai,Sign up later,No,"Lakhisarai, Bihar",1
+112,4,Madhepura,Sign up later,No,"Madhepura, Bihar",1
+113,4,Madhubani,Sign up later,No,"Madhubani, Bihar",1
+114,4,Munger,Sign up later,No,"Munger, Bihar",1
+115,4,Muzaffarpur,Sign up later,No,"Muzaffarpur, Bihar",1
+116,4,Nalanda,Sign up later,No,"Nalanda, Bihar",1
+117,4,Nawada,Sign up later,No,"Nawada, Bihar",1
+118,4,Pashchim Champaran,Sign up later,No,"Pashchim Champaran, Bihar",1
+119,4,Patna,Sign up now,No,"Patna, Bihar",0
+120,4,Purbi Champaran,Sign up later,No,"Purbi Champaran, Bihar",1
+121,4,Purnea,Sign up later,No,"Purnea, Bihar",1
+122,4,Rohtas,Sign up later,No,"Rohtas, Bihar",1
+123,4,Saharsa,Sign up later,No,"Saharsa, Bihar",1
+124,4,Samastipur,Sign up later,No,"Samastipur, Bihar",1
+125,4,Saran,Sign up later,No,"Saran, Bihar",1
+126,4,Sheikhpura,Sign up later,No,"Sheikhpura, Bihar",1
+127,4,Sheohar,Sign up later,No,"Sheohar, Bihar",1
+128,4,Sitamarhi,Sign up later,No,"Sitamarhi, Bihar",1
+129,4,Siwan,Sign up later,No,"Siwan, Bihar",1
+130,4,Supaul,Sign up later,No,"Supaul, Bihar",1
+131,4,Vaishali,Sign up later,No,"Vaishali, Bihar",1
+132,5,Chandigarh,Find out why first,No,"Chandigarh, Chandigarh",2
+133,6,Balod,Sign up later,No,"Balod, Chhattisgarh",1
+134,6,Balodabazar Bhatapara,Sign up later,No,"Balodabazar Bhatapara, Chhattisgarh",1
+135,6,Balrampur Ramanujganj,Sign up now,No,"Balrampur Ramanujganj, Chhattisgarh",0
+136,6,Bastar,Sign up now,No,"Bastar, Chhattisgarh",0
+137,6,Bemetara,Sign up later,No,"Bemetara, Chhattisgarh",1
+138,6,Bijapur,Too small for the list,No,"Bijapur, Chhattisgarh",3
+139,6,Bilaspur,Sign up now,No,"Bilaspur, Chhattisgarh",0
+140,6,Dantewada,Too small for the list,No,"Dantewada, Chhattisgarh",3
+141,6,Dhamtari,Sign up later,No,"Dhamtari, Chhattisgarh",1
+142,6,Durg,Sign up later,No,"Durg, Chhattisgarh",1
+143,6,Gariaband,Sign up now,No,"Gariaband, Chhattisgarh",0
+144,6,Gaurela Pendra Marwahi,Too small for the list,No,"Gaurela Pendra Marwahi, Chhattisgarh",3
+145,6,Janjgir Champa,Sign up later,No,"Janjgir Champa, Chhattisgarh",1
+146,6,Jashpur,Sign up now,No,"Jashpur, Chhattisgarh",0
+147,6,Kabirdham,Sign up later,No,"Kabirdham, Chhattisgarh",1
+148,6,Khairagarh Chhuikhadan Gandai,Too small for the list,No,"Khairagarh Chhuikhadan Gandai, Chhattisgarh",3
+149,6,Kondagaon,Sign up now,No,"Kondagaon, Chhattisgarh",0
+150,6,Korba,Sign up now,No,"Korba, Chhattisgarh",0
+151,6,Korea,Too small for the list,No,"Korea, Chhattisgarh",3
+152,6,Mahasamund,Sign up later,No,"Mahasamund, Chhattisgarh",1
+153,6,Manendragarh Chirmiri Bharatpur,Too small for the list,No,"Manendragarh Chirmiri Bharatpur, Chhattisgarh",3
+154,6,Mohla Manpur Ambagarh Chouki,Too small for the list,No,"Mohla Manpur Ambagarh Chouki, Chhattisgarh",3
+155,6,Mungeli,Sign up later,No,"Mungeli, Chhattisgarh",1
+156,6,Narayanpur,Too small for the list,No,"Narayanpur, Chhattisgarh",3
+157,6,North Bastar Kanker,Sign up later,No,"North Bastar Kanker, Chhattisgarh",1
+158,6,Raigarh,Sign up now,No,"Raigarh, Chhattisgarh",0
+159,6,Raipur,Sign up now,No,"Raipur, Chhattisgarh",0
+160,6,Rajnandgaon,Sign up now,No,"Rajnandgaon, Chhattisgarh",0
+161,6,Sakti,Sign up later,No,"Sakti, Chhattisgarh",1
+162,6,Sarangarh Bilaigarh,Sign up later,No,"Sarangarh Bilaigarh, Chhattisgarh",1
+163,6,Sukma,Too small for the list,No,"Sukma, Chhattisgarh",3
+164,6,Surajpur,Sign up now,No,"Surajpur, Chhattisgarh",0
+165,6,Surguja,Sign up now,No,"Surguja, Chhattisgarh",0
+166,7,Dadra and Nagar Haveli,Sign up now,No,"Dadra and Nagar Haveli, Dadra & Nagar Haveli & Daman & Diu",0
+167,7,Daman,Sign up now,No,"Daman, Dadra & Nagar Haveli & Daman & Diu",0
+168,7,Diu,Too small for the list,No,"Diu, Dadra & Nagar Haveli & Daman & Diu",3
+169,8,Central,Sign up later,Yes,"Central, Delhi",1
+170,8,Central North,Sign up later,Yes,"Central North, Delhi",1
+171,8,East,Sign up later,Yes,"East, Delhi",1
+172,8,New Delhi,Sign up now,Yes,"New Delhi, Delhi",0
+173,8,North,Sign up later,Yes,"North, Delhi",1
+174,8,North East,Sign up later,Yes,"North East, Delhi",1
+175,8,North West,Sign up later,Yes,"North West, Delhi",1
+176,8,Old Delhi,Sign up later,Yes,"Old Delhi, Delhi",1
+177,8,Outer North,Sign up later,Yes,"Outer North, Delhi",1
+178,8,Shahdara,Too small for the list,No,"Shahdara, Delhi",3
+179,8,South,Sign up later,Yes,"South, Delhi",1
+180,8,South East,Sign up later,Yes,"South East, Delhi",1
+181,8,South West,Sign up later,Yes,"South West, Delhi",1
+182,8,West,Sign up later,Yes,"West, Delhi",1
+183,9,Kushavati,Too small for the list,No,"Kushavati, Goa",3
+184,9,North Goa,Sign up now,No,"North Goa, Goa",0
+185,9,South Goa,Sign up now,No,"South Goa, Goa",0
+186,10,Ahmedabad,Sign up later,Yes,"Ahmedabad, Gujarat",1
+187,10,Amreli,Find out why first,No,"Amreli, Gujarat",2
+188,10,Anand,Find out why first,No,"Anand, Gujarat",2
+189,10,Aravalli,Sign up later,No,"Aravalli, Gujarat",1
+190,10,Banaskantha,Sign up later,No,"Banaskantha, Gujarat",1
+191,10,Bharuch,Sign up now,No,"Bharuch, Gujarat",0
+192,10,Bhavnagar,Find out why first,No,"Bhavnagar, Gujarat",2
+193,10,Botad,Find out why first,No,"Botad, Gujarat",2
+194,10,Chhotaudepur,Sign up later,No,"Chhotaudepur, Gujarat",1
+195,10,Dahod,Sign up now,No,"Dahod, Gujarat",0
+196,10,Dangs,Too small for the list,No,"Dangs, Gujarat",3
+197,10,Devbhumi Dwarka,Find out why first,No,"Devbhumi Dwarka, Gujarat",2
+198,10,Gandhinagar,Sign up later,Yes,"Gandhinagar, Gujarat",1
+199,10,Gir Somnath,Find out why first,No,"Gir Somnath, Gujarat",2
+200,10,Jamnagar,Sign up later,No,"Jamnagar, Gujarat",1
+201,10,Junagadh,Find out why first,No,"Junagadh, Gujarat",2
+202,10,Kachchh,Sign up now,No,"Kachchh, Gujarat",0
+203,10,Kheda,Find out why first,No,"Kheda, Gujarat",2
+204,10,Mahesana,Sign up later,No,"Mahesana, Gujarat",1
+205,10,Mahisagar,Sign up later,No,"Mahisagar, Gujarat",1
+206,10,Morbi,Sign up now,No,"Morbi, Gujarat",0
+207,10,Narmada,Too small for the list,No,"Narmada, Gujarat",3
+208,10,Navsari,Sign up later,No,"Navsari, Gujarat",1
+209,10,Panchmahals,Sign up later,No,"Panchmahals, Gujarat",1
+210,10,Patan,Sign up later,No,"Patan, Gujarat",1
+211,10,Porbandar,Too small for the list,No,"Porbandar, Gujarat",3
+212,10,Rajkot,Find out why first,No,"Rajkot, Gujarat",2
+213,10,Sabarkantha,Sign up later,No,"Sabarkantha, Gujarat",1
+214,10,Surat,Sign up later,No,"Surat, Gujarat",1
+215,10,Surendranagar,Sign up later,No,"Surendranagar, Gujarat",1
+216,10,Tapi,Sign up later,No,"Tapi, Gujarat",1
+217,10,Vadodara,Sign up later,No,"Vadodara, Gujarat",1
+218,10,Valsad,Sign up now,No,"Valsad, Gujarat",0
+219,10,Vav Tharad,Sign up now,No,"Vav Tharad, Gujarat",0
+220,11,Ambala,Find out why first,No,"Ambala, Haryana",2
+221,11,Bhiwani,Sign up later,No,"Bhiwani, Haryana",1
+222,11,Charkhi Dadri,Sign up later,No,"Charkhi Dadri, Haryana",1
+223,11,Faridabad,Sign up later,Yes,"Faridabad, Haryana",1
+224,11,Fatehabad,Find out why first,No,"Fatehabad, Haryana",2
+225,11,Gurugram,Sign up now,Yes,"Gurugram, Haryana",0
+226,11,Hansi,Find out why first,No,"Hansi, Haryana",2
+227,11,Hisar,Find out why first,No,"Hisar, Haryana",2
+228,11,Jhajjar,Sign up now,No,"Jhajjar, Haryana",0
+229,11,Jind,Find out why first,No,"Jind, Haryana",2
+230,11,Kaithal,Find out why first,No,"Kaithal, Haryana",2
+231,11,Karnal,Find out why first,No,"Karnal, Haryana",2
+232,11,Kurukshetra,Find out why first,No,"Kurukshetra, Haryana",2
+233,11,Mahendragarh,Sign up later,No,"Mahendragarh, Haryana",1
+234,11,Nuh,Sign up later,No,"Nuh, Haryana",1
+235,11,Palwal,Sign up later,No,"Palwal, Haryana",1
+236,11,Panchkula,Sign up later,No,"Panchkula, Haryana",1
+237,11,Panipat,Sign up later,No,"Panipat, Haryana",1
+238,11,Rewari,Sign up now,No,"Rewari, Haryana",0
+239,11,Rohtak,Sign up later,No,"Rohtak, Haryana",1
+240,11,Sirsa,Sign up later,No,"Sirsa, Haryana",1
+241,11,Sonipat,Sign up later,No,"Sonipat, Haryana",1
+242,11,Yamunanagar,Find out why first,No,"Yamunanagar, Haryana",2
+243,12,Bilaspur,Too small for the list,No,"Bilaspur, Himachal Pradesh",3
+244,12,Chamba,Too small for the list,No,"Chamba, Himachal Pradesh",3
+245,12,Hamirpur,Find out why first,No,"Hamirpur, Himachal Pradesh",2
+246,12,Kangra,Find out why first,No,"Kangra, Himachal Pradesh",2
+247,12,Kinnaur,Too small for the list,No,"Kinnaur, Himachal Pradesh",3
+248,12,Kullu,Find out why first,No,"Kullu, Himachal Pradesh",2
+249,12,Lahaul and Spiti,Too small for the list,No,"Lahaul and Spiti, Himachal Pradesh",3
+250,12,Mandi,Find out why first,No,"Mandi, Himachal Pradesh",2
+251,12,Shimla,Sign up later,No,"Shimla, Himachal Pradesh",1
+252,12,Sirmaur,Sign up later,No,"Sirmaur, Himachal Pradesh",1
+253,12,Solan,Sign up later,No,"Solan, Himachal Pradesh",1
+254,12,Una,Find out why first,No,"Una, Himachal Pradesh",2
+255,13,Anantnag,Find out why first,No,"Anantnag, Jammu & Kashmir",2
+256,13,Bandipore,Too small for the list,No,"Bandipore, Jammu & Kashmir",3
+257,13,Baramulla,Find out why first,No,"Baramulla, Jammu & Kashmir",2
+258,13,Budgam,Sign up later,No,"Budgam, Jammu & Kashmir",1
+259,13,Doda,Too small for the list,No,"Doda, Jammu & Kashmir",3
+260,13,Ganderbal,Too small for the list,No,"Ganderbal, Jammu & Kashmir",3
+261,13,Jammu,Sign up later,No,"Jammu, Jammu & Kashmir",1
+262,13,Kathua,Sign up later,No,"Kathua, Jammu & Kashmir",1
+263,13,Kishtwar,Too small for the list,No,"Kishtwar, Jammu & Kashmir",3
+264,13,Kulgam,Too small for the list,No,"Kulgam, Jammu & Kashmir",3
+265,13,Kupwara,Sign up later,No,"Kupwara, Jammu & Kashmir",1
+266,13,Mirpur,Too small for the list,No,"Mirpur, Jammu & Kashmir",3
+267,13,Muzaffarabad,Too small for the list,No,"Muzaffarabad, Jammu & Kashmir",3
+268,13,Poonch,Too small for the list,No,"Poonch, Jammu & Kashmir",3
+269,13,Pulwama,Sign up later,No,"Pulwama, Jammu & Kashmir",1
+270,13,Rajouri,Sign up later,No,"Rajouri, Jammu & Kashmir",1
+271,13,Ramban,Too small for the list,No,"Ramban, Jammu & Kashmir",3
+272,13,Reasi,Too small for the list,No,"Reasi, Jammu & Kashmir",3
+273,13,Samba,Sign up later,No,"Samba, Jammu & Kashmir",1
+274,13,Shopian,Too small for the list,No,"Shopian, Jammu & Kashmir",3
+275,13,Srinagar,Sign up later,No,"Srinagar, Jammu & Kashmir",1
+276,13,Udhampur,Sign up later,No,"Udhampur, Jammu & Kashmir",1
+277,14,Bokaro,Sign up later,No,"Bokaro, Jharkhand",1
+278,14,Chatra,Sign up later,No,"Chatra, Jharkhand",1
+279,14,Deoghar,Sign up later,No,"Deoghar, Jharkhand",1
+280,14,Dhanbad,Sign up later,No,"Dhanbad, Jharkhand",1
+281,14,Dumka,Sign up now,No,"Dumka, Jharkhand",0
+282,14,East Singhbhum,Sign up later,No,"East Singhbhum, Jharkhand",1
+283,14,Garhwa,Sign up now,No,"Garhwa, Jharkhand",0
+284,14,Giridih,Sign up later,No,"Giridih, Jharkhand",1
+285,14,Godda,Sign up later,No,"Godda, Jharkhand",1
+286,14,Gumla,Sign up now,No,"Gumla, Jharkhand",0
+287,14,Hazaribag,Sign up later,No,"Hazaribag, Jharkhand",1
+288,14,Jamtara,Sign up now,No,"Jamtara, Jharkhand",0
+289,14,Khunti,Too small for the list,No,"Khunti, Jharkhand",3
+290,14,Koderma,Sign up now,No,"Koderma, Jharkhand",0
+291,14,Latehar,Sign up now,No,"Latehar, Jharkhand",0
+292,14,Lohardaga,Too small for the list,No,"Lohardaga, Jharkhand",3
+293,14,Pakur,Sign up now,No,"Pakur, Jharkhand",0
+294,14,Palamu,Sign up now,No,"Palamu, Jharkhand",0
+295,14,Ramgarh,Sign up later,No,"Ramgarh, Jharkhand",1
+296,14,Ranchi,Sign up later,No,"Ranchi, Jharkhand",1
+297,14,Sahibganj,Sign up now,No,"Sahibganj, Jharkhand",0
+298,14,Seraikela Kharsawan,Sign up later,No,"Seraikela Kharsawan, Jharkhand",1
+299,14,Simdega,Too small for the list,No,"Simdega, Jharkhand",3
+300,14,West Singhbhum,Sign up now,No,"West Singhbhum, Jharkhand",0
+301,15,Bagalkote,Sign up now,No,"Bagalkote, Karnataka",0
+302,15,Ballari,Sign up now,No,"Ballari, Karnataka",0
+303,15,Belagavi,Sign up now,No,"Belagavi, Karnataka",0
+304,15,Bengaluru Rural,Sign up now,Yes,"Bengaluru Rural, Karnataka",0
+305,15,Bengaluru South,Sign up now,Yes,"Bengaluru South, Karnataka",0
+306,15,Bengaluru Urban,Sign up now,Yes,"Bengaluru Urban, Karnataka",0
+307,15,Bidar,Sign up now,No,"Bidar, Karnataka",0
+308,15,Chamarajanagar,Sign up now,No,"Chamarajanagar, Karnataka",0
+309,15,Chikkaballapur,Sign up now,No,"Chikkaballapur, Karnataka",0
+310,15,Chikkamagaluru,Sign up now,No,"Chikkamagaluru, Karnataka",0
+311,15,Chitradurga,Sign up now,No,"Chitradurga, Karnataka",0
+312,15,Dakshina Kannada,Sign up now,No,"Dakshina Kannada, Karnataka",0
+313,15,Davanagere,Sign up later,No,"Davanagere, Karnataka",1
+314,15,Dharwad,Sign up now,No,"Dharwad, Karnataka",0
+315,15,Gadag,Sign up now,No,"Gadag, Karnataka",0
+316,15,Hassan,Sign up now,No,"Hassan, Karnataka",0
+317,15,Haveri,Sign up now,No,"Haveri, Karnataka",0
+318,15,Kalaburagi,Sign up now,No,"Kalaburagi, Karnataka",0
+319,15,Kodagu,Sign up now,No,"Kodagu, Karnataka",0
+320,15,Kolar,Sign up now,No,"Kolar, Karnataka",0
+321,15,Koppal,Sign up now,No,"Koppal, Karnataka",0
+322,15,Mandya,Sign up now,No,"Mandya, Karnataka",0
+323,15,Mysuru,Sign up now,No,"Mysuru, Karnataka",0
+324,15,Raichur,Sign up now,No,"Raichur, Karnataka",0
+325,15,Shivamogga,Sign up now,No,"Shivamogga, Karnataka",0
+326,15,Tumakuru,Sign up now,No,"Tumakuru, Karnataka",0
+327,15,Udupi,Sign up later,No,"Udupi, Karnataka",1
+328,15,Uttara Kannada,Sign up now,No,"Uttara Kannada, Karnataka",0
+329,15,Vijayanagara,Sign up now,No,"Vijayanagara, Karnataka",0
+330,15,Vijayapura,Sign up now,No,"Vijayapura, Karnataka",0
+331,15,Yadgiri,Sign up now,No,"Yadgiri, Karnataka",0
+332,16,Alappuzha,Find out why first,No,"Alappuzha, Kerala",2
+333,16,Ernakulam,Find out why first,No,"Ernakulam, Kerala",2
+334,16,Idukki,Find out why first,No,"Idukki, Kerala",2
+335,16,Kannur,Find out why first,No,"Kannur, Kerala",2
+336,16,Kasargod,Find out why first,No,"Kasargod, Kerala",2
+337,16,Kollam,Find out why first,No,"Kollam, Kerala",2
+338,16,Kottayam,Find out why first,No,"Kottayam, Kerala",2
+339,16,Kozhikode,Find out why first,No,"Kozhikode, Kerala",2
+340,16,Malappuram,Find out why first,No,"Malappuram, Kerala",2
+341,16,Palakkad,Find out why first,No,"Palakkad, Kerala",2
+342,16,Pathanamthitta,Find out why first,No,"Pathanamthitta, Kerala",2
+343,16,Thiruvananthapuram,Find out why first,No,"Thiruvananthapuram, Kerala",2
+344,16,Thrissur,Find out why first,No,"Thrissur, Kerala",2
+345,16,Wayanad,Find out why first,No,"Wayanad, Kerala",2
+346,17,Kargil,Too small for the list,No,"Kargil, Ladakh",3
+347,17,Leh Ladakh,Too small for the list,No,"Leh Ladakh, Ladakh",3
+348,18,Lakshadweep,Too small for the list,No,"Lakshadweep, Lakshadweep",3
+349,19,Agar Malwa,Sign up now,No,"Agar Malwa, Madhya Pradesh",0
+350,19,Alirajpur,Sign up later,No,"Alirajpur, Madhya Pradesh",1
+351,19,Anuppur,Sign up later,No,"Anuppur, Madhya Pradesh",1
+352,19,Ashoknagar,Sign up later,No,"Ashoknagar, Madhya Pradesh",1
+353,19,Balaghat,Sign up later,No,"Balaghat, Madhya Pradesh",1
+354,19,Barwani,Sign up later,No,"Barwani, Madhya Pradesh",1
+355,19,Betul,Sign up later,No,"Betul, Madhya Pradesh",1
+356,19,Bhind,Sign up later,No,"Bhind, Madhya Pradesh",1
+357,19,Bhopal,Sign up later,No,"Bhopal, Madhya Pradesh",1
+358,19,Burhanpur,Find out why first,No,"Burhanpur, Madhya Pradesh",2
+359,19,Chhatarpur,Sign up later,No,"Chhatarpur, Madhya Pradesh",1
+360,19,Chhindwara,Sign up later,No,"Chhindwara, Madhya Pradesh",1
+361,19,Damoh,Sign up later,No,"Damoh, Madhya Pradesh",1
+362,19,Datia,Sign up later,No,"Datia, Madhya Pradesh",1
+363,19,Dewas,Sign up later,No,"Dewas, Madhya Pradesh",1
+364,19,Dhar,Sign up now,No,"Dhar, Madhya Pradesh",0
+365,19,Dindori,Sign up later,No,"Dindori, Madhya Pradesh",1
+366,19,Guna,Sign up later,No,"Guna, Madhya Pradesh",1
+367,19,Gwalior,Sign up later,No,"Gwalior, Madhya Pradesh",1
+368,19,Harda,Sign up later,No,"Harda, Madhya Pradesh",1
+369,19,Indore,Sign up now,No,"Indore, Madhya Pradesh",0
+370,19,Jabalpur,Sign up later,No,"Jabalpur, Madhya Pradesh",1
+371,19,Jhabua,Sign up now,No,"Jhabua, Madhya Pradesh",0
+372,19,Katni,Sign up later,No,"Katni, Madhya Pradesh",1
+373,19,Khandwa,Sign up later,No,"Khandwa, Madhya Pradesh",1
+374,19,Khargone,Sign up later,No,"Khargone, Madhya Pradesh",1
+375,19,Maihar,Sign up later,No,"Maihar, Madhya Pradesh",1
+376,19,Mandla,Sign up later,No,"Mandla, Madhya Pradesh",1
+377,19,Mandsaur,Sign up later,No,"Mandsaur, Madhya Pradesh",1
+378,19,Mauganj,Too small for the list,No,"Mauganj, Madhya Pradesh",3
+379,19,Morena,Sign up later,No,"Morena, Madhya Pradesh",1
+380,19,Narmadapuram,Sign up now,No,"Narmadapuram, Madhya Pradesh",0
+381,19,Narsinghpur,Sign up later,No,"Narsinghpur, Madhya Pradesh",1
+382,19,Neemuch,Sign up later,No,"Neemuch, Madhya Pradesh",1
+383,19,Niwari,Too small for the list,No,"Niwari, Madhya Pradesh",3
+384,19,Pandhurna,Too small for the list,No,"Pandhurna, Madhya Pradesh",3
+385,19,Panna,Sign up later,No,"Panna, Madhya Pradesh",1
+386,19,Raisen,Sign up now,No,"Raisen, Madhya Pradesh",0
+387,19,Rajgarh,Sign up later,No,"Rajgarh, Madhya Pradesh",1
+388,19,Ratlam,Sign up now,No,"Ratlam, Madhya Pradesh",0
+389,19,Rewa,Sign up later,No,"Rewa, Madhya Pradesh",1
+390,19,Sagar,Sign up later,No,"Sagar, Madhya Pradesh",1
+391,19,Satna,Sign up later,No,"Satna, Madhya Pradesh",1
+392,19,Sehore,Sign up later,No,"Sehore, Madhya Pradesh",1
+393,19,Seoni,Sign up later,No,"Seoni, Madhya Pradesh",1
+394,19,Shahdol,Sign up later,No,"Shahdol, Madhya Pradesh",1
+395,19,Shajapur,Sign up later,No,"Shajapur, Madhya Pradesh",1
+396,19,Sheopur,Sign up later,No,"Sheopur, Madhya Pradesh",1
+397,19,Shivpuri,Sign up later,No,"Shivpuri, Madhya Pradesh",1
+398,19,Sidhi,Sign up later,No,"Sidhi, Madhya Pradesh",1
+399,19,Singrauli,Sign up now,No,"Singrauli, Madhya Pradesh",0
+400,19,Tikamgarh,Sign up later,No,"Tikamgarh, Madhya Pradesh",1
+401,19,Ujjain,Sign up later,No,"Ujjain, Madhya Pradesh",1
+402,19,Umaria,Sign up later,No,"Umaria, Madhya Pradesh",1
+403,19,Vidisha,Sign up later,No,"Vidisha, Madhya Pradesh",1
+404,20,Ahilyanagar,Sign up now,No,"Ahilyanagar, Maharashtra",0
+405,20,Akola,Sign up later,No,"Akola, Maharashtra",1
+406,20,Amravati,Sign up later,No,"Amravati, Maharashtra",1
+407,20,Beed,Sign up now,No,"Beed, Maharashtra",0
+408,20,Bhandara,Sign up later,No,"Bhandara, Maharashtra",1
+409,20,Buldhana,Sign up now,No,"Buldhana, Maharashtra",0
+410,20,Chandrapur,Sign up later,No,"Chandrapur, Maharashtra",1
+411,20,Chhatrapati Sambhaji Nagar,Sign up now,No,"Chhatrapati Sambhaji Nagar, Maharashtra",0
+412,20,Dharashiv,Sign up now,No,"Dharashiv, Maharashtra",0
+413,20,Dhule,Sign up now,No,"Dhule, Maharashtra",0
+414,20,Gadchiroli,Sign up now,No,"Gadchiroli, Maharashtra",0
+415,20,Gondia,Sign up later,No,"Gondia, Maharashtra",1
+416,20,Hingoli,Sign up now,No,"Hingoli, Maharashtra",0
+417,20,Jalgaon,Sign up later,No,"Jalgaon, Maharashtra",1
+418,20,Jalna,Sign up now,No,"Jalna, Maharashtra",0
+419,20,Kolhapur,Sign up later,No,"Kolhapur, Maharashtra",1
+420,20,Latur,Sign up now,No,"Latur, Maharashtra",0
+421,20,Mumbai,Sign up later,Yes,"Mumbai, Maharashtra",1
+422,20,Mumbai Suburban,Find out why first,Yes,"Mumbai Suburban, Maharashtra",2
+423,20,Nagpur,Sign up later,No,"Nagpur, Maharashtra",1
+424,20,Nanded,Sign up now,No,"Nanded, Maharashtra",0
+425,20,Nandurbar,Sign up now,No,"Nandurbar, Maharashtra",0
+426,20,Nashik,Sign up now,No,"Nashik, Maharashtra",0
+427,20,Palghar,Find out why first,Yes,"Palghar, Maharashtra",2
+428,20,Parbhani,Sign up now,No,"Parbhani, Maharashtra",0
+429,20,Pune,Sign up now,Yes,"Pune, Maharashtra",0
+430,20,Raigad,Sign up now,Yes,"Raigad, Maharashtra",0
+431,20,Ratnagiri,Sign up later,No,"Ratnagiri, Maharashtra",1
+432,20,Sangli,Sign up later,No,"Sangli, Maharashtra",1
+433,20,Satara,Sign up now,No,"Satara, Maharashtra",0
+434,20,Sindhudurg,Sign up later,No,"Sindhudurg, Maharashtra",1
+435,20,Solapur,Sign up now,No,"Solapur, Maharashtra",0
+436,20,Thane,Sign up later,Yes,"Thane, Maharashtra",1
+437,20,Wardha,Sign up now,No,"Wardha, Maharashtra",0
+438,20,Washim,Sign up now,No,"Washim, Maharashtra",0
+439,20,Yavatmal,Sign up now,No,"Yavatmal, Maharashtra",0
+440,21,Bishnupur,Too small for the list,No,"Bishnupur, Manipur",3
+441,21,Chandel,Too small for the list,No,"Chandel, Manipur",3
+442,21,Churachandpur,Too small for the list,No,"Churachandpur, Manipur",3
+443,21,Imphal East,Too small for the list,No,"Imphal East, Manipur",3
+444,21,Imphal West,Find out why first,No,"Imphal West, Manipur",2
+445,21,Jiribam,Too small for the list,No,"Jiribam, Manipur",3
+446,21,Kakching,Too small for the list,No,"Kakching, Manipur",3
+447,21,Kamjong,Too small for the list,No,"Kamjong, Manipur",3
+448,21,Kangpokpi,Too small for the list,No,"Kangpokpi, Manipur",3
+449,21,Noney,Too small for the list,No,"Noney, Manipur",3
+450,21,Pherzawl,Too small for the list,No,"Pherzawl, Manipur",3
+451,21,Senapati,Too small for the list,No,"Senapati, Manipur",3
+452,21,Tamenglong,Too small for the list,No,"Tamenglong, Manipur",3
+453,21,Tengnoupal,Too small for the list,No,"Tengnoupal, Manipur",3
+454,21,Thoubal,Too small for the list,No,"Thoubal, Manipur",3
+455,21,Ukhrul,Too small for the list,No,"Ukhrul, Manipur",3
+456,22,East Garo Hills,Too small for the list,No,"East Garo Hills, Meghalaya",3
+457,22,East Jaintia Hills,Too small for the list,No,"East Jaintia Hills, Meghalaya",3
+458,22,East Khasi Hills,Sign up now,No,"East Khasi Hills, Meghalaya",0
+459,22,Eastern West Khasi Hills,Too small for the list,No,"Eastern West Khasi Hills, Meghalaya",3
+460,22,North Garo Hills,Too small for the list,No,"North Garo Hills, Meghalaya",3
+461,22,Ri Bhoi,Too small for the list,No,"Ri Bhoi, Meghalaya",3
+462,22,South Garo Hills,Too small for the list,No,"South Garo Hills, Meghalaya",3
+463,22,South West Garo Hills,Too small for the list,No,"South West Garo Hills, Meghalaya",3
+464,22,South West Khasi Hills,Too small for the list,No,"South West Khasi Hills, Meghalaya",3
+465,22,West Garo Hills,Sign up later,No,"West Garo Hills, Meghalaya",1
+466,22,West Jaintia Hills,Too small for the list,No,"West Jaintia Hills, Meghalaya",3
+467,22,West Khasi Hills,Too small for the list,No,"West Khasi Hills, Meghalaya",3
+468,23,Aizawl,Too small for the list,No,"Aizawl, Mizoram",3
+469,23,Champhai,Too small for the list,No,"Champhai, Mizoram",3
+470,23,Hnahthial,Too small for the list,No,"Hnahthial, Mizoram",3
+471,23,Khawzawl,Too small for the list,No,"Khawzawl, Mizoram",3
+472,23,Kolasib,Too small for the list,No,"Kolasib, Mizoram",3
+473,23,Lawngtlai,Too small for the list,No,"Lawngtlai, Mizoram",3
+474,23,Lunglei,Too small for the list,No,"Lunglei, Mizoram",3
+475,23,Mamit,Too small for the list,No,"Mamit, Mizoram",3
+476,23,Saitual,Too small for the list,No,"Saitual, Mizoram",3
+477,23,Serchhip,Too small for the list,No,"Serchhip, Mizoram",3
+478,23,Siaha,Too small for the list,No,"Siaha, Mizoram",3
+479,24,Chumoukedima,Too small for the list,No,"Chumoukedima, Nagaland",3
+480,24,Dimapur,Too small for the list,No,"Dimapur, Nagaland",3
+481,24,Kiphire,Too small for the list,No,"Kiphire, Nagaland",3
+482,24,Kohima,Too small for the list,No,"Kohima, Nagaland",3
+483,24,Longleng,Too small for the list,No,"Longleng, Nagaland",3
+484,24,Meluri,Too small for the list,No,"Meluri, Nagaland",3
+485,24,Mokokchung,Too small for the list,No,"Mokokchung, Nagaland",3
+486,24,Mon,Too small for the list,No,"Mon, Nagaland",3
+487,24,Niuland,Too small for the list,No,"Niuland, Nagaland",3
+488,24,Noklak,Too small for the list,No,"Noklak, Nagaland",3
+489,24,Peren,Too small for the list,No,"Peren, Nagaland",3
+490,24,Phek,Too small for the list,No,"Phek, Nagaland",3
+491,24,Shamator,Too small for the list,No,"Shamator, Nagaland",3
+492,24,Tseminyu,Too small for the list,No,"Tseminyu, Nagaland",3
+493,24,Tuensang,Too small for the list,No,"Tuensang, Nagaland",3
+494,24,Wokha,Too small for the list,No,"Wokha, Nagaland",3
+495,24,Zunheboto,Too small for the list,No,"Zunheboto, Nagaland",3
+496,25,Angul,Sign up now,No,"Angul, Odisha",0
+497,25,Balangir,Sign up now,No,"Balangir, Odisha",0
+498,25,Balasore,Sign up later,No,"Balasore, Odisha",1
+499,25,Bargarh,Sign up later,No,"Bargarh, Odisha",1
+500,25,Bhadrak,Sign up later,No,"Bhadrak, Odisha",1
+501,25,Boudh,Too small for the list,No,"Boudh, Odisha",3
+502,25,Cuttack,Sign up now,No,"Cuttack, Odisha",0
+503,25,Deogarh,Too small for the list,No,"Deogarh, Odisha",3
+504,25,Dhenkanal,Sign up later,No,"Dhenkanal, Odisha",1
+505,25,Gajapati,Sign up now,No,"Gajapati, Odisha",0
+506,25,Ganjam,Sign up later,No,"Ganjam, Odisha",1
+507,25,Jagatsinghpur,Sign up now,No,"Jagatsinghpur, Odisha",0
+508,25,Jajpur,Sign up now,No,"Jajpur, Odisha",0
+509,25,Jharsuguda,Sign up now,No,"Jharsuguda, Odisha",0
+510,25,Kalahandi,Sign up now,No,"Kalahandi, Odisha",0
+511,25,Kandhamal,Sign up now,No,"Kandhamal, Odisha",0
+512,25,Kendrapara,Sign up now,No,"Kendrapara, Odisha",0
+513,25,Kendujhar,Sign up now,No,"Kendujhar, Odisha",0
+514,25,Khordha,Sign up now,No,"Khordha, Odisha",0
+515,25,Koraput,Sign up now,No,"Koraput, Odisha",0
+516,25,Malkangiri,Sign up now,No,"Malkangiri, Odisha",0
+517,25,Mayurbhanj,Sign up later,No,"Mayurbhanj, Odisha",1
+518,25,Nabarangpur,Sign up now,No,"Nabarangpur, Odisha",0
+519,25,Nayagarh,Sign up later,No,"Nayagarh, Odisha",1
+520,25,Nuapada,Sign up now,No,"Nuapada, Odisha",0
+521,25,Puri,Sign up later,No,"Puri, Odisha",1
+522,25,Rayagada,Sign up now,No,"Rayagada, Odisha",0
+523,25,Sambalpur,Sign up now,No,"Sambalpur, Odisha",0
+524,25,Subarnapur,Sign up now,No,"Subarnapur, Odisha",0
+525,25,Sundargarh,Sign up now,No,"Sundargarh, Odisha",0
+526,26,Karaikal,Too small for the list,No,"Karaikal, Puducherry",3
+527,26,Mahe,Too small for the list,No,"Mahe, Puducherry",3
+528,26,Puducherry,Find out why first,No,"Puducherry, Puducherry",2
+529,26,Yanam,Too small for the list,No,"Yanam, Puducherry",3
+530,27,Amritsar,Find out why first,No,"Amritsar, Punjab",2
+531,27,Barnala,Find out why first,No,"Barnala, Punjab",2
+532,27,Bathinda,Find out why first,No,"Bathinda, Punjab",2
+533,27,Faridkot,Find out why first,No,"Faridkot, Punjab",2
+534,27,Fatehgarh Sahib,Find out why first,No,"Fatehgarh Sahib, Punjab",2
+535,27,Fazilka,Find out why first,No,"Fazilka, Punjab",2
+536,27,Ferozepur,Find out why first,No,"Ferozepur, Punjab",2
+537,27,Gurdaspur,Find out why first,No,"Gurdaspur, Punjab",2
+538,27,Hoshiarpur,Find out why first,No,"Hoshiarpur, Punjab",2
+539,27,Jalandhar,Find out why first,No,"Jalandhar, Punjab",2
+540,27,Kapurthala,Sign up later,No,"Kapurthala, Punjab",1
+541,27,Ludhiana,Find out why first,No,"Ludhiana, Punjab",2
+542,27,Malerkotla,Too small for the list,No,"Malerkotla, Punjab",3
+543,27,Mansa,Find out why first,No,"Mansa, Punjab",2
+544,27,Moga,Find out why first,No,"Moga, Punjab",2
+545,27,Pathankot,Find out why first,No,"Pathankot, Punjab",2
+546,27,Patiala,Find out why first,No,"Patiala, Punjab",2
+547,27,Rupnagar,Find out why first,No,"Rupnagar, Punjab",2
+548,27,SAS Nagar,Sign up later,No,"SAS Nagar, Punjab",1
+549,27,Sangrur,Find out why first,No,"Sangrur, Punjab",2
+550,27,Shaheed Bhagat Singh Nagar,Too small for the list,No,"Shaheed Bhagat Singh Nagar, Punjab",3
+551,27,Sri Muktsar Sahib,Find out why first,No,"Sri Muktsar Sahib, Punjab",2
+552,27,Tarn Taran,Find out why first,No,"Tarn Taran, Punjab",2
+553,28,Ajmer,Sign up later,No,"Ajmer, Rajasthan",1
+554,28,Alwar,Sign up later,No,"Alwar, Rajasthan",1
+555,28,Balotra,Sign up now,No,"Balotra, Rajasthan",0
+556,28,Banswara,Sign up now,No,"Banswara, Rajasthan",0
+557,28,Baran,Sign up later,No,"Baran, Rajasthan",1
+558,28,Barmer,Sign up now,No,"Barmer, Rajasthan",0
+559,28,Beawar,Sign up later,No,"Beawar, Rajasthan",1
+560,28,Bharatpur,Sign up later,No,"Bharatpur, Rajasthan",1
+561,28,Bhilwara,Sign up later,No,"Bhilwara, Rajasthan",1
+562,28,Bikaner,Sign up later,No,"Bikaner, Rajasthan",1
+563,28,Bundi,Sign up later,No,"Bundi, Rajasthan",1
+564,28,Chittorgarh,Sign up now,No,"Chittorgarh, Rajasthan",0
+565,28,Churu,Sign up later,No,"Churu, Rajasthan",1
+566,28,Dausa,Sign up later,No,"Dausa, Rajasthan",1
+567,28,Deedwana Kuchaman,Sign up later,No,"Deedwana Kuchaman, Rajasthan",1
+568,28,Deeg,Sign up later,No,"Deeg, Rajasthan",1
+569,28,Dholpur,Sign up later,No,"Dholpur, Rajasthan",1
+570,28,Dungarpur,Sign up later,No,"Dungarpur, Rajasthan",1
+571,28,Hanumangarh,Sign up later,No,"Hanumangarh, Rajasthan",1
+572,28,Jaipur,Sign up later,No,"Jaipur, Rajasthan",1
+573,28,Jaisalmer,Sign up now,No,"Jaisalmer, Rajasthan",0
+574,28,Jalore,Sign up later,No,"Jalore, Rajasthan",1
+575,28,Jhalawar,Sign up later,No,"Jhalawar, Rajasthan",1
+576,28,Jhunjhunu,Sign up later,No,"Jhunjhunu, Rajasthan",1
+577,28,Jodhpur,Sign up later,No,"Jodhpur, Rajasthan",1
+578,28,Karauli,Sign up now,No,"Karauli, Rajasthan",0
+579,28,Khairthal Tijara,Sign up later,No,"Khairthal Tijara, Rajasthan",1
+580,28,Kota,Sign up later,No,"Kota, Rajasthan",1
+581,28,Kotputli Behror,Sign up now,No,"Kotputli Behror, Rajasthan",0
+582,28,Nagaur,Sign up now,No,"Nagaur, Rajasthan",0
+583,28,Pali,Sign up later,No,"Pali, Rajasthan",1
+584,28,Phalodi,Sign up now,No,"Phalodi, Rajasthan",0
+585,28,Pratapgarh,Sign up now,No,"Pratapgarh, Rajasthan",0
+586,28,Rajsamand,Sign up later,No,"Rajsamand, Rajasthan",1
+587,28,Salumber,Too small for the list,No,"Salumber, Rajasthan",3
+588,28,Sawai Madhopur,Sign up later,No,"Sawai Madhopur, Rajasthan",1
+589,28,Sikar,Sign up later,No,"Sikar, Rajasthan",1
+590,28,Sirohi,Sign up later,No,"Sirohi, Rajasthan",1
+591,28,Sri Ganganagar,Sign up later,No,"Sri Ganganagar, Rajasthan",1
+592,28,Tonk,Sign up later,No,"Tonk, Rajasthan",1
+593,28,Udaipur,Sign up later,No,"Udaipur, Rajasthan",1
+594,29,Gangtok,Too small for the list,No,"Gangtok, Sikkim",3
+595,29,Gyalshing,Too small for the list,No,"Gyalshing, Sikkim",3
+596,29,Mangan,Too small for the list,No,"Mangan, Sikkim",3
+597,29,Namchi,Too small for the list,No,"Namchi, Sikkim",3
+598,29,Pakyong,Too small for the list,No,"Pakyong, Sikkim",3
+599,29,Soreng,Too small for the list,No,"Soreng, Sikkim",3
+600,30,Ariyalur,Find out why first,No,"Ariyalur, Tamil Nadu",2
+601,30,Chengalpattu,Sign up later,Yes,"Chengalpattu, Tamil Nadu",1
+602,30,Chennai,Sign up later,Yes,"Chennai, Tamil Nadu",1
+603,30,Coimbatore,Find out why first,No,"Coimbatore, Tamil Nadu",2
+604,30,Cuddalore,Find out why first,No,"Cuddalore, Tamil Nadu",2
+605,30,Dharmapuri,Sign up later,No,"Dharmapuri, Tamil Nadu",1
+606,30,Dindigul,Find out why first,No,"Dindigul, Tamil Nadu",2
+607,30,Erode,Find out why first,No,"Erode, Tamil Nadu",2
+608,30,Kallakurichi,Find out why first,No,"Kallakurichi, Tamil Nadu",2
+609,30,Kancheepuram,Sign up now,Yes,"Kancheepuram, Tamil Nadu",0
+610,30,Kanniyakumari,Find out why first,No,"Kanniyakumari, Tamil Nadu",2
+611,30,Karur,Find out why first,No,"Karur, Tamil Nadu",2
+612,30,Krishnagiri,Sign up now,No,"Krishnagiri, Tamil Nadu",0
+613,30,Madurai,Find out why first,No,"Madurai, Tamil Nadu",2
+614,30,Mayiladuthurai,Find out why first,No,"Mayiladuthurai, Tamil Nadu",2
+615,30,Nagapattinam,Find out why first,No,"Nagapattinam, Tamil Nadu",2
+616,30,Namakkal,Find out why first,No,"Namakkal, Tamil Nadu",2
+617,30,Perambalur,Sign up later,No,"Perambalur, Tamil Nadu",1
+618,30,Pudukkottai,Find out why first,No,"Pudukkottai, Tamil Nadu",2
+619,30,Ramanathapuram,Find out why first,No,"Ramanathapuram, Tamil Nadu",2
+620,30,Ranipet,Sign up later,No,"Ranipet, Tamil Nadu",1
+621,30,Salem,Sign up later,No,"Salem, Tamil Nadu",1
+622,30,Sivaganga,Find out why first,No,"Sivaganga, Tamil Nadu",2
+623,30,Tenkasi,Find out why first,No,"Tenkasi, Tamil Nadu",2
+624,30,Thanjavur,Find out why first,No,"Thanjavur, Tamil Nadu",2
+625,30,The Nilgiris,Find out why first,No,"The Nilgiris, Tamil Nadu",2
+626,30,Theni,Find out why first,No,"Theni, Tamil Nadu",2
+627,30,Thoothukudi,Find out why first,No,"Thoothukudi, Tamil Nadu",2
+628,30,Tiruchirappalli,Find out why first,No,"Tiruchirappalli, Tamil Nadu",2
+629,30,Tirunelveli,Find out why first,No,"Tirunelveli, Tamil Nadu",2
+630,30,Tirupathur,Sign up later,No,"Tirupathur, Tamil Nadu",1
+631,30,Tiruppur,Sign up later,No,"Tiruppur, Tamil Nadu",1
+632,30,Tiruvallur,Sign up later,Yes,"Tiruvallur, Tamil Nadu",1
+633,30,Tiruvannamalai,Find out why first,No,"Tiruvannamalai, Tamil Nadu",2
+634,30,Tiruvarur,Find out why first,No,"Tiruvarur, Tamil Nadu",2
+635,30,Vellore,Sign up later,No,"Vellore, Tamil Nadu",1
+636,30,Viluppuram,Find out why first,No,"Viluppuram, Tamil Nadu",2
+637,30,Virudhunagar,Find out why first,No,"Virudhunagar, Tamil Nadu",2
+638,31,Adilabad,Sign up now,No,"Adilabad, Telangana",0
+639,31,Bhadradri Kothagudem,Sign up now,No,"Bhadradri Kothagudem, Telangana",0
+640,31,Hanumakonda,Sign up now,No,"Hanumakonda, Telangana",0
+641,31,Hyderabad,Sign up now,Yes,"Hyderabad, Telangana",0
+642,31,Jagtial,Sign up now,No,"Jagtial, Telangana",0
+643,31,Jangaon,Sign up now,No,"Jangaon, Telangana",0
+644,31,Jayashankar Bhupalpally,Sign up now,No,"Jayashankar Bhupalpally, Telangana",0
+645,31,Jogulamba Gadwal,Sign up now,No,"Jogulamba Gadwal, Telangana",0
+646,31,Kamareddy,Sign up now,No,"Kamareddy, Telangana",0
+647,31,Karimnagar,Sign up now,No,"Karimnagar, Telangana",0
+648,31,Khammam,Sign up now,No,"Khammam, Telangana",0
+649,31,Kumuram Bheem Asifabad,Sign up now,No,"Kumuram Bheem Asifabad, Telangana",0
+650,31,Mahabubabad,Sign up now,No,"Mahabubabad, Telangana",0
+651,31,Mahabubnagar,Sign up now,No,"Mahabubnagar, Telangana",0
+652,31,Mancherial,Sign up now,No,"Mancherial, Telangana",0
+653,31,Medak,Sign up now,No,"Medak, Telangana",0
+654,31,Medchal Malkajgiri,Sign up now,Yes,"Medchal Malkajgiri, Telangana",0
+655,31,Mulugu,Too small for the list,No,"Mulugu, Telangana",3
+656,31,Nagarkurnool,Sign up now,No,"Nagarkurnool, Telangana",0
+657,31,Nalgonda,Sign up now,No,"Nalgonda, Telangana",0
+658,31,Narayanpet,Sign up now,No,"Narayanpet, Telangana",0
+659,31,Nirmal,Sign up now,No,"Nirmal, Telangana",0
+660,31,Nizamabad,Sign up now,No,"Nizamabad, Telangana",0
+661,31,Peddapalli,Sign up now,No,"Peddapalli, Telangana",0
+662,31,Rajanna Sircilla,Sign up now,No,"Rajanna Sircilla, Telangana",0
+663,31,Rangareddy,Sign up now,Yes,"Rangareddy, Telangana",0
+664,31,Sangareddy,Sign up now,Yes,"Sangareddy, Telangana",0
+665,31,Siddipet,Sign up now,No,"Siddipet, Telangana",0
+666,31,Suryapet,Sign up now,No,"Suryapet, Telangana",0
+667,31,Vikarabad,Sign up now,No,"Vikarabad, Telangana",0
+668,31,Wanaparthy,Sign up now,No,"Wanaparthy, Telangana",0
+669,31,Warangal,Sign up now,No,"Warangal, Telangana",0
+670,31,Yadadri Bhuvanagiri,Sign up now,No,"Yadadri Bhuvanagiri, Telangana",0
+671,32,Dhalai,Too small for the list,No,"Dhalai, Tripura",3
+672,32,Gomati,Too small for the list,No,"Gomati, Tripura",3
+673,32,Khowai,Too small for the list,No,"Khowai, Tripura",3
+674,32,North Tripura,Too small for the list,No,"North Tripura, Tripura",3
+675,32,Sepahijala,Too small for the list,No,"Sepahijala, Tripura",3
+676,32,South Tripura,Too small for the list,No,"South Tripura, Tripura",3
+677,32,Unakoti,Too small for the list,No,"Unakoti, Tripura",3
+678,32,West Tripura,Find out why first,No,"West Tripura, Tripura",2
+679,33,Agra,Sign up later,No,"Agra, Uttar Pradesh",1
+680,33,Aligarh,Sign up later,No,"Aligarh, Uttar Pradesh",1
+681,33,Ambedkar Nagar,Find out why first,No,"Ambedkar Nagar, Uttar Pradesh",2
+682,33,Amethi,Sign up later,No,"Amethi, Uttar Pradesh",1
+683,33,Amroha,Sign up later,No,"Amroha, Uttar Pradesh",1
+684,33,Auraiya,Sign up later,No,"Auraiya, Uttar Pradesh",1
+685,33,Ayodhya,Find out why first,No,"Ayodhya, Uttar Pradesh",2
+686,33,Azamgarh,Find out why first,No,"Azamgarh, Uttar Pradesh",2
+687,33,Bagpat,Sign up later,No,"Bagpat, Uttar Pradesh",1
+688,33,Bahraich,Find out why first,No,"Bahraich, Uttar Pradesh",2
+689,33,Ballia,Find out why first,No,"Ballia, Uttar Pradesh",2
+690,33,Balrampur,Find out why first,No,"Balrampur, Uttar Pradesh",2
+691,33,Banda,Find out why first,No,"Banda, Uttar Pradesh",2
+692,33,Barabanki,Find out why first,No,"Barabanki, Uttar Pradesh",2
+693,33,Bareilly,Find out why first,No,"Bareilly, Uttar Pradesh",2
+694,33,Basti,Sign up later,No,"Basti, Uttar Pradesh",1
+695,33,Bhadohi,Find out why first,No,"Bhadohi, Uttar Pradesh",2
+696,33,Bijnor,Find out why first,No,"Bijnor, Uttar Pradesh",2
+697,33,Budaun,Find out why first,No,"Budaun, Uttar Pradesh",2
+698,33,Bulandshahr,Sign up later,No,"Bulandshahr, Uttar Pradesh",1
+699,33,Chandauli,Find out why first,No,"Chandauli, Uttar Pradesh",2
+700,33,Chitrakoot,Find out why first,No,"Chitrakoot, Uttar Pradesh",2
+701,33,Deoria,Sign up later,No,"Deoria, Uttar Pradesh",1
+702,33,Etah,Sign up later,No,"Etah, Uttar Pradesh",1
+703,33,Etawah,Sign up later,No,"Etawah, Uttar Pradesh",1
+704,33,Farrukhabad,Find out why first,No,"Farrukhabad, Uttar Pradesh",2
+705,33,Fatehpur,Find out why first,No,"Fatehpur, Uttar Pradesh",2
+706,33,Firozabad,Find out why first,No,"Firozabad, Uttar Pradesh",2
+707,33,Gautambuddha Nagar,Sign up now,Yes,"Gautambuddha Nagar, Uttar Pradesh",0
+708,33,Ghaziabad,Sign up later,Yes,"Ghaziabad, Uttar Pradesh",1
+709,33,Ghazipur,Find out why first,No,"Ghazipur, Uttar Pradesh",2
+710,33,Gonda,Find out why first,No,"Gonda, Uttar Pradesh",2
+711,33,Gorakhpur,Sign up later,No,"Gorakhpur, Uttar Pradesh",1
+712,33,Hamirpur,Find out why first,No,"Hamirpur, Uttar Pradesh",2
+713,33,Hapur,Sign up later,No,"Hapur, Uttar Pradesh",1
+714,33,Hardoi,Find out why first,No,"Hardoi, Uttar Pradesh",2
+715,33,Hathras,Sign up later,No,"Hathras, Uttar Pradesh",1
+716,33,Jalaun,Sign up later,No,"Jalaun, Uttar Pradesh",1
+717,33,Jaunpur,Find out why first,No,"Jaunpur, Uttar Pradesh",2
+718,33,Jhansi,Sign up later,No,"Jhansi, Uttar Pradesh",1
+719,33,Kannauj,Find out why first,No,"Kannauj, Uttar Pradesh",2
+720,33,Kanpur Dehat,Sign up later,No,"Kanpur Dehat, Uttar Pradesh",1
+721,33,Kanpur Nagar,Find out why first,No,"Kanpur Nagar, Uttar Pradesh",2
+722,33,Kasganj,Sign up later,No,"Kasganj, Uttar Pradesh",1
+723,33,Kaushambi,Find out why first,No,"Kaushambi, Uttar Pradesh",2
+724,33,Kushinagar,Sign up later,No,"Kushinagar, Uttar Pradesh",1
+725,33,Lakhimpur Kheri,Find out why first,No,"Lakhimpur Kheri, Uttar Pradesh",2
+726,33,Lalitpur,Find out why first,No,"Lalitpur, Uttar Pradesh",2
+727,33,Lucknow,Sign up later,No,"Lucknow, Uttar Pradesh",1
+728,33,Maharajganj,Find out why first,No,"Maharajganj, Uttar Pradesh",2
+729,33,Mahoba,Find out why first,No,"Mahoba, Uttar Pradesh",2
+730,33,Mainpuri,Sign up later,No,"Mainpuri, Uttar Pradesh",1
+731,33,Mathura,Sign up later,No,"Mathura, Uttar Pradesh",1
+732,33,Mau,Find out why first,No,"Mau, Uttar Pradesh",2
+733,33,Meerut,Find out why first,No,"Meerut, Uttar Pradesh",2
+734,33,Mirzapur,Find out why first,No,"Mirzapur, Uttar Pradesh",2
+735,33,Moradabad,Sign up later,No,"Moradabad, Uttar Pradesh",1
+736,33,Muzaffarnagar,Find out why first,No,"Muzaffarnagar, Uttar Pradesh",2
+737,33,Pilibhit,Find out why first,No,"Pilibhit, Uttar Pradesh",2
+738,33,Pratapgarh,Find out why first,No,"Pratapgarh, Uttar Pradesh",2
+739,33,Prayagraj,Find out why first,No,"Prayagraj, Uttar Pradesh",2
+740,33,Raebareli,Find out why first,No,"Raebareli, Uttar Pradesh",2
+741,33,Rampur,Sign up later,No,"Rampur, Uttar Pradesh",1
+742,33,Saharanpur,Find out why first,No,"Saharanpur, Uttar Pradesh",2
+743,33,Sambhal,Find out why first,No,"Sambhal, Uttar Pradesh",2
+744,33,Sant Kabir Nagar,Find out why first,No,"Sant Kabir Nagar, Uttar Pradesh",2
+745,33,Shahjahanpur,Find out why first,No,"Shahjahanpur, Uttar Pradesh",2
+746,33,Shamli,Find out why first,No,"Shamli, Uttar Pradesh",2
+747,33,Shravasti,Find out why first,No,"Shravasti, Uttar Pradesh",2
+748,33,Siddharthnagar,Sign up later,No,"Siddharthnagar, Uttar Pradesh",1
+749,33,Sitapur,Find out why first,No,"Sitapur, Uttar Pradesh",2
+750,33,Sonbhadra,Sign up later,No,"Sonbhadra, Uttar Pradesh",1
+751,33,Sultanpur,Find out why first,No,"Sultanpur, Uttar Pradesh",2
+752,33,Unnao,Find out why first,No,"Unnao, Uttar Pradesh",2
+753,33,Varanasi,Find out why first,No,"Varanasi, Uttar Pradesh",2
+754,34,Almora,Too small for the list,No,"Almora, Uttarakhand",3
+755,34,Bageshwar,Too small for the list,No,"Bageshwar, Uttarakhand",3
+756,34,Chamoli,Too small for the list,No,"Chamoli, Uttarakhand",3
+757,34,Champawat,Too small for the list,No,"Champawat, Uttarakhand",3
+758,34,Dehradun,Sign up later,No,"Dehradun, Uttarakhand",1
+759,34,Haridwar,Sign up later,No,"Haridwar, Uttarakhand",1
+760,34,Nainital,Find out why first,No,"Nainital, Uttarakhand",2
+761,34,Pauri Garhwal,Sign up later,No,"Pauri Garhwal, Uttarakhand",1
+762,34,Pithoragarh,Too small for the list,No,"Pithoragarh, Uttarakhand",3
+763,34,Rudraprayag,Too small for the list,No,"Rudraprayag, Uttarakhand",3
+764,34,Tehri Garhwal,Sign up later,No,"Tehri Garhwal, Uttarakhand",1
+765,34,Udham Singh Nagar,Sign up later,No,"Udham Singh Nagar, Uttarakhand",1
+766,34,Uttarkashi,Too small for the list,No,"Uttarkashi, Uttarakhand",3
+767,35,Alipurduar,Sign up later,No,"Alipurduar, West Bengal",1
+768,35,Bankura,Find out why first,No,"Bankura, West Bengal",2
+769,35,Birbhum,Find out why first,No,"Birbhum, West Bengal",2
+770,35,Cooch Behar,Find out why first,No,"Cooch Behar, West Bengal",2
+771,35,Dakshin Dinajpur,Find out why first,No,"Dakshin Dinajpur, West Bengal",2
+772,35,Darjeeling,Sign up later,No,"Darjeeling, West Bengal",1
+773,35,Hooghly,Sign up later,Yes,"Hooghly, West Bengal",1
+774,35,Howrah,Sign up later,Yes,"Howrah, West Bengal",1
+775,35,Jalpaiguri,Sign up later,No,"Jalpaiguri, West Bengal",1
+776,35,Jhargram,Sign up later,No,"Jhargram, West Bengal",1
+777,35,Kalimpong,Too small for the list,No,"Kalimpong, West Bengal",3
+778,35,Kolkata,Sign up later,Yes,"Kolkata, West Bengal",1
+779,35,Malda,Sign up later,No,"Malda, West Bengal",1
+780,35,Murshidabad,Find out why first,No,"Murshidabad, West Bengal",2
+781,35,Nadia,Sign up later,No,"Nadia, West Bengal",1
+782,35,North Twenty Four Parganas,Sign up later,Yes,"North Twenty Four Parganas, West Bengal",1
+783,35,Paschim Bardhaman,Sign up later,No,"Paschim Bardhaman, West Bengal",1
+784,35,Paschim Medinipur,Sign up later,No,"Paschim Medinipur, West Bengal",1
+785,35,Purba Bardhaman,Find out why first,No,"Purba Bardhaman, West Bengal",2
+786,35,Purba Medinipur,Sign up later,No,"Purba Medinipur, West Bengal",1
+787,35,Purulia,Find out why first,No,"Purulia, West Bengal",2
+788,35,South Twenty Four Parganas,Sign up later,Yes,"South Twenty Four Parganas, West Bengal",1
+789,35,Uttar Dinajpur,Sign up later,No,"Uttar Dinajpur, West Bengal",1

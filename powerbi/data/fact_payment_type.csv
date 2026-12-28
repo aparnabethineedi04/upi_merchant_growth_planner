@@ -1,0 +1,2485 @@
+state_id,quarter_id,payment_type,payments
+0,12,To businesses,86168
+0,13,To businesses,123565
+0,14,To businesses,169369
+0,15,To businesses,259587
+0,16,To businesses,396140
+0,17,To businesses,629016
+0,18,To businesses,866124
+0,19,To businesses,1130336
+0,20,To businesses,1254352
+0,21,To businesses,1593082
+0,22,To businesses,1795799
+0,23,To businesses,2204624
+0,24,To businesses,2483253
+0,25,To businesses,2830230
+0,26,To businesses,3128743
+0,27,To businesses,3637868
+0,28,To businesses,3813109
+0,29,To businesses,3953793
+0,30,To businesses,4184644
+0,31,To businesses,4719538
+0,32,To businesses,4993199
+0,33,To businesses,4915599
+0,34,To businesses,5161748
+1,12,To businesses,122228605
+1,13,To businesses,137701586
+1,14,To businesses,195005296
+1,15,To businesses,223299270
+1,16,To businesses,295596425
+1,17,To businesses,357185042
+1,18,To businesses,425082142
+1,19,To businesses,468020065
+1,20,To businesses,526737073
+1,21,To businesses,613447829
+1,22,To businesses,730559498
+1,23,To businesses,800499764
+1,24,To businesses,907194749
+1,25,To businesses,1043588059
+1,26,To businesses,1154960340
+1,27,To businesses,1284541504
+1,28,To businesses,1349213113
+1,29,To businesses,1445602514
+1,30,To businesses,1575163628
+1,31,To businesses,1696774348
+1,32,To businesses,1812911085
+1,33,To businesses,1978617733
+1,34,To businesses,2102205240
+2,12,To businesses,268630
+2,13,To businesses,357066
+2,14,To businesses,445416
+2,15,To businesses,624665
+2,16,To businesses,974159
+2,17,To businesses,1560097
+2,18,To businesses,2127733
+2,19,To businesses,2753357
+2,20,To businesses,3193883
+2,21,To businesses,4518172
+2,22,To businesses,5692334
+2,23,To businesses,6707771
+2,24,To businesses,7729487
+2,25,To businesses,9939346
+2,26,To businesses,12397130
+2,27,To businesses,13968413
+2,28,To businesses,15250004
+2,29,To businesses,17910730
+2,30,To businesses,21332176
+2,31,To businesses,20914837
+2,32,To businesses,20987088
+2,33,To businesses,24690742
+2,34,To businesses,30415100
+3,12,To businesses,3579513
+3,13,To businesses,4119253
+3,14,To businesses,6486596
+3,15,To businesses,10034417
+3,16,To businesses,16994856
+3,17,To businesses,24578300
+3,18,To businesses,34972826
+3,19,To businesses,41152378
+3,20,To businesses,49721049
+3,21,To businesses,62198937
+3,22,To businesses,80789947
+3,23,To businesses,93896583
+3,24,To businesses,108690485
+3,25,To businesses,143706811
+3,26,To businesses,159283968
+3,27,To businesses,178000773
+3,28,To businesses,202129241
+3,29,To businesses,228314633
+3,30,To businesses,257785154
+3,31,To businesses,262799498
+3,32,To businesses,280234793
+3,33,To businesses,314710936
+3,34,To businesses,337373420
+4,12,To businesses,33189718
+4,13,To businesses,42188486
+4,14,To businesses,60516429
+4,15,To businesses,80117478
+4,16,To businesses,110204201
+4,17,To businesses,149362668
+4,18,To businesses,172516214
+4,19,To businesses,219181745
+4,20,To businesses,256728191
+4,21,To businesses,339365938
+4,22,To businesses,364225692
+4,23,To businesses,471333078
+4,24,To businesses,544022949
+4,25,To businesses,693433446
+4,26,To businesses,710563604
+4,27,To businesses,820470734
+4,28,To businesses,800286778
+4,29,To businesses,980327979
+4,30,To businesses,1002602349
+4,31,To businesses,1119034346
+4,32,To businesses,1152850594
+4,33,To businesses,1295213536
+4,34,To businesses,1308596141
+5,12,To businesses,1728889
+5,13,To businesses,1673769
+5,14,To businesses,2650201
+5,15,To businesses,2956450
+5,16,To businesses,3654287
+5,17,To businesses,4970069
+5,18,To businesses,5882444
+5,19,To businesses,6381514
+5,20,To businesses,6679868
+5,21,To businesses,8001836
+5,22,To businesses,9100188
+5,23,To businesses,9344696
+5,24,To businesses,9276490
+5,25,To businesses,11519996
+5,26,To businesses,12269851
+5,27,To businesses,12890043
+5,28,To businesses,13786138
+5,29,To businesses,14246760
+5,30,To businesses,15506364
+5,31,To businesses,15785608
+5,32,To businesses,15927532
+5,33,To businesses,17838348
+5,34,To businesses,19516308
+6,12,To businesses,19091610
+6,13,To businesses,19178737
+6,14,To businesses,33321770
+6,15,To businesses,42220296
+6,16,To businesses,57726019
+6,17,To businesses,73440835
+6,18,To businesses,87352711
+6,19,To businesses,102175844
+6,20,To businesses,113977816
+6,21,To businesses,136171929
+6,22,To businesses,158512662
+6,23,To businesses,183166600
+6,24,To businesses,209330663
+6,25,To businesses,241644172
+6,26,To businesses,260777393
+6,27,To businesses,296276945
+6,28,To businesses,292745236
+6,29,To businesses,320942200
+6,30,To businesses,346929895
+6,31,To businesses,369466099
+6,32,To businesses,381331900
+6,33,To businesses,402505854
+6,34,To businesses,420117368
+7,12,To businesses,969125
+7,13,To businesses,1065450
+7,14,To businesses,1727177
+7,15,To businesses,2297983
+7,16,To businesses,3219540
+7,17,To businesses,4326687
+7,18,To businesses,5333300
+7,19,To businesses,6545310
+7,20,To businesses,7186722
+7,21,To businesses,8303022
+7,22,To businesses,9373489
+7,23,To businesses,11546558
+7,24,To businesses,13145056
+7,25,To businesses,14877323
+7,26,To businesses,15976900
+7,27,To businesses,18263646
+7,28,To businesses,18323342
+7,29,To businesses,19481392
+7,30,To businesses,21544940
+7,31,To businesses,22194792
+7,32,To businesses,23012051
+7,33,To businesses,22891864
+7,34,To businesses,24250823
+8,12,To businesses,56615267
+8,13,To businesses,54742475
+8,14,To businesses,82693069
+8,15,To businesses,91396064
+8,16,To businesses,118196322
+8,17,To businesses,159256415
+8,18,To businesses,193226144
+8,19,To businesses,213906227
+8,20,To businesses,241528649
+8,21,To businesses,293401714
+8,22,To businesses,339588954
+8,23,To businesses,373762989
+8,24,To businesses,411667423
+8,25,To businesses,509081017
+8,26,To businesses,552938672
+8,27,To businesses,597843647
+8,28,To businesses,618162326
+8,29,To businesses,662259192
+8,30,To businesses,714113988
+8,31,To businesses,727159498
+8,32,To businesses,729639080
+8,33,To businesses,802878308
+8,34,To businesses,859911948
+9,12,To businesses,2615744
+9,13,To businesses,2174178
+9,14,To businesses,3288618
+9,15,To businesses,5639629
+9,16,To businesses,7310623
+9,17,To businesses,8797632
+9,18,To businesses,10069731
+9,19,To businesses,13577360
+9,20,To businesses,14541027
+9,21,To businesses,16228200
+9,22,To businesses,16701945
+9,23,To businesses,21043935
+9,24,To businesses,22126561
+9,25,To businesses,23876060
+9,26,To businesses,23713527
+9,27,To businesses,30230530
+9,28,To businesses,32194383
+9,29,To businesses,30469355
+9,30,To businesses,30620188
+9,31,To businesses,35239184
+9,32,To businesses,36831929
+9,33,To businesses,37488228
+9,34,To businesses,37801320
+10,12,To businesses,36594813
+10,13,To businesses,41144828
+10,14,To businesses,61450401
+10,15,To businesses,71950994
+10,16,To businesses,98716618
+10,17,To businesses,126999953
+10,18,To businesses,157589389
+10,19,To businesses,179290320
+10,20,To businesses,204120466
+10,21,To businesses,245264196
+10,22,To businesses,282686065
+10,23,To businesses,323807182
+10,24,To businesses,369258483
+10,25,To businesses,441428904
+10,26,To businesses,473594132
+10,27,To businesses,522588190
+10,28,To businesses,569309965
+10,29,To businesses,602292300
+10,30,To businesses,684049224
+10,31,To businesses,672395110
+10,32,To businesses,720203459
+10,33,To businesses,757197417
+10,34,To businesses,842473381
+11,12,To businesses,46819759
+11,13,To businesses,52047541
+11,14,To businesses,77143949
+11,15,To businesses,85064659
+11,16,To businesses,112255341
+11,17,To businesses,148317828
+11,18,To businesses,182189584
+11,19,To businesses,197287674
+11,20,To businesses,219069526
+11,21,To businesses,273061935
+11,22,To businesses,306428250
+11,23,To businesses,339854772
+11,24,To businesses,373122494
+11,25,To businesses,476635703
+11,26,To businesses,513982387
+11,27,To businesses,546237947
+11,28,To businesses,552381807
+11,29,To businesses,627408882
+11,30,To businesses,676587870
+11,31,To businesses,679431344
+11,32,To businesses,682240539
+11,33,To businesses,768184781
+11,34,To businesses,835715111
+12,12,To businesses,2729674
+12,13,To businesses,3324890
+12,14,To businesses,4599348
+12,15,To businesses,5779795
+12,16,To businesses,7493598
+12,17,To businesses,11288487
+12,18,To businesses,12331466
+12,19,To businesses,15080061
+12,20,To businesses,15826198
+12,21,To businesses,21622495
+12,22,To businesses,20360373
+12,23,To businesses,25051506
+12,24,To businesses,24834607
+12,25,To businesses,34599835
+12,26,To businesses,31103167
+12,27,To businesses,33892927
+12,28,To businesses,36211260
+12,29,To businesses,41619250
+12,30,To businesses,38757665
+12,31,To businesses,39612159
+12,32,To businesses,39046196
+12,33,To businesses,47984389
+12,34,To businesses,47484722
+13,12,To businesses,1821330
+13,13,To businesses,2461450
+13,14,To businesses,3104332
+13,15,To businesses,4460916
+13,16,To businesses,6333871
+13,17,To businesses,10304279
+13,18,To businesses,13247341
+13,19,To businesses,18526673
+13,20,To businesses,21801222
+13,21,To businesses,31290114
+13,22,To businesses,35773150
+13,23,To businesses,41933534
+13,24,To businesses,45932216
+13,25,To businesses,68626394
+13,26,To businesses,72576759
+13,27,To businesses,77050079
+13,28,To businesses,80196524
+13,29,To businesses,98320985
+13,30,To businesses,101539363
+13,31,To businesses,98610091
+13,32,To businesses,93587796
+13,33,To businesses,117475120
+13,34,To businesses,128343396
+14,12,To businesses,21235684
+14,13,To businesses,22645520
+14,14,To businesses,35362822
+14,15,To businesses,46792105
+14,16,To businesses,62624486
+14,17,To businesses,79513404
+14,18,To businesses,93843062
+14,19,To businesses,112033002
+14,20,To businesses,127450739
+14,21,To businesses,157909691
+14,22,To businesses,177337898
+14,23,To businesses,211872201
+14,24,To businesses,240172406
+14,25,To businesses,290437854
+14,26,To businesses,302180456
+14,27,To businesses,339852753
+14,28,To businesses,343440347
+14,29,To businesses,394139963
+14,30,To businesses,415102736
+14,31,To businesses,441921141
+14,32,To businesses,455474383
+14,33,To businesses,498662306
+14,34,To businesses,512322435
+15,12,To businesses,278444938
+15,13,To businesses,240282738
+15,14,To businesses,382783587
+15,15,To businesses,428409513
+15,16,To businesses,573122892
+15,17,To businesses,722776073
+15,18,To businesses,878792459
+15,19,To businesses,973811552
+15,20,To businesses,1108594530
+15,21,To businesses,1254350536
+15,22,To businesses,1474542255
+15,23,To businesses,1599837426
+15,24,To businesses,1769743226
+15,25,To businesses,1944859250
+15,26,To businesses,2093950803
+15,27,To businesses,2233293582
+15,28,To businesses,2427111761
+15,29,To businesses,2452632899
+15,30,To businesses,2545361507
+15,31,To businesses,2703392355
+15,32,To businesses,2825330293
+15,33,To businesses,3033113369
+15,34,To businesses,3201010466
+16,12,To businesses,17500843
+16,13,To businesses,16995197
+16,14,To businesses,26792845
+16,15,To businesses,35632663
+16,16,To businesses,49169365
+16,17,To businesses,57745367
+16,18,To businesses,72429593
+16,19,To businesses,81180394
+16,20,To businesses,85084073
+16,21,To businesses,90888495
+16,22,To businesses,100655472
+16,23,To businesses,108215077
+16,24,To businesses,109820926
+16,25,To businesses,120226924
+16,26,To businesses,131732251
+16,27,To businesses,143632641
+16,28,To businesses,153309373
+16,29,To businesses,150007968
+16,30,To businesses,165209747
+16,31,To businesses,177673616
+16,32,To businesses,180100477
+16,33,To businesses,191946358
+16,34,To businesses,219582913
+17,12,To businesses,110768
+17,13,To businesses,196095
+17,14,To businesses,269662
+17,15,To businesses,285865
+17,16,To businesses,333285
+17,17,To businesses,587810
+17,18,To businesses,710428
+17,19,To businesses,773705
+17,20,To businesses,794686
+17,21,To businesses,1437079
+17,22,To businesses,1693969
+17,23,To businesses,1624260
+17,24,To businesses,1611509
+17,25,To businesses,2943855
+17,26,To businesses,3592229
+17,27,To businesses,3075686
+17,28,To businesses,2532508
+17,29,To businesses,4345406
+17,30,To businesses,4892557
+17,31,To businesses,3470604
+17,32,To businesses,3180624
+17,33,To businesses,5270609
+17,34,To businesses,6231324
+18,12,To businesses,3956
+18,13,To businesses,3416
+18,14,To businesses,4919
+18,15,To businesses,5279
+18,16,To businesses,6831
+18,17,To businesses,7795
+18,18,To businesses,8822
+18,19,To businesses,8933
+18,20,To businesses,11319
+18,21,To businesses,15989
+18,22,To businesses,22701
+18,23,To businesses,46222
+18,24,To businesses,65567
+18,25,To businesses,103328
+18,26,To businesses,119755
+18,27,To businesses,151047
+18,28,To businesses,186433
+18,29,To businesses,197029
+18,30,To businesses,210108
+18,31,To businesses,219710
+18,32,To businesses,229831
+18,33,To businesses,248709
+18,34,To businesses,260303
+19,12,To businesses,79551215
+19,13,To businesses,68475966
+19,14,To businesses,124505570
+19,15,To businesses,154372079
+19,16,To businesses,208119201
+19,17,To businesses,254146400
+19,18,To businesses,298169767
+19,19,To businesses,346579011
+19,20,To businesses,395551751
+19,21,To businesses,468684552
+19,22,To businesses,555828663
+19,23,To businesses,636732492
+19,24,To businesses,747491424
+19,25,To businesses,859901226
+19,26,To businesses,926585300
+19,27,To businesses,1024836894
+19,28,To businesses,1040983000
+19,29,To businesses,1143273346
+19,30,To businesses,1244302556
+19,31,To businesses,1317761396
+19,32,To businesses,1369000689
+19,33,To businesses,1456576342
+19,34,To businesses,1514038310
+20,12,To businesses,241600887
+20,13,To businesses,229413959
+20,14,To businesses,362427389
+20,15,To businesses,441281724
+20,16,To businesses,597190812
+20,17,To businesses,739763476
+20,18,To businesses,868371330
+20,19,To businesses,998769959
+20,20,To businesses,1121600766
+20,21,To businesses,1273343788
+20,22,To businesses,1427891144
+20,23,To businesses,1627859322
+20,24,To businesses,1798938438
+20,25,To businesses,1975738521
+20,26,To businesses,2100939879
+20,27,To businesses,2354931274
+20,28,To businesses,2530485146
+20,29,To businesses,2660636662
+20,30,To businesses,2829226611
+20,31,To businesses,3052486746
+20,32,To businesses,3200987799
+20,33,To businesses,3413003601
+20,34,To businesses,3487177587
+21,12,To businesses,220308
+21,13,To businesses,250250
+21,14,To businesses,336219
+21,15,To businesses,368527
+21,16,To businesses,509928
+21,17,To businesses,645557
+21,18,To businesses,837582
+21,19,To businesses,928790
+21,20,To businesses,1073657
+21,21,To businesses,585926
+21,22,To businesses,250465
+21,23,To businesses,688632
+21,24,To businesses,1380355
+21,25,To businesses,2012748
+21,26,To businesses,2087985
+21,27,To businesses,2123143
+21,28,To businesses,2888122
+21,29,To businesses,3542824
+21,30,To businesses,4269941
+21,31,To businesses,4174837
+21,32,To businesses,4367144
+21,33,To businesses,4552091
+21,34,To businesses,5594368
+22,12,To businesses,170026
+22,13,To businesses,193215
+22,14,To businesses,261011
+22,15,To businesses,348960
+22,16,To businesses,522433
+22,17,To businesses,740673
+22,18,To businesses,1033414
+22,19,To businesses,1152974
+22,20,To businesses,1323801
+22,21,To businesses,1830555
+22,22,To businesses,2204934
+22,23,To businesses,2726364
+22,24,To businesses,3259975
+22,25,To businesses,5343544
+22,26,To businesses,5773240
+22,27,To businesses,6601880
+22,28,To businesses,7368816
+22,29,To businesses,9006438
+22,30,To businesses,10342245
+22,31,To businesses,9681598
+22,32,To businesses,8839945
+22,33,To businesses,10836114
+22,34,To businesses,11759015
+23,12,To businesses,67889
+23,13,To businesses,74439
+23,14,To businesses,93972
+23,15,To businesses,107464
+23,16,To businesses,134652
+23,17,To businesses,166864
+23,18,To businesses,209057
+23,19,To businesses,261186
+23,20,To businesses,276865
+23,21,To businesses,358005
+23,22,To businesses,389679
+23,23,To businesses,511251
+23,24,To businesses,577796
+23,25,To businesses,854085
+23,26,To businesses,1032373
+23,27,To businesses,1194828
+23,28,To businesses,1464155
+23,29,To businesses,1693554
+23,30,To businesses,2025992
+23,31,To businesses,1979390
+23,32,To businesses,1959194
+23,33,To businesses,2231778
+23,34,To businesses,2530876
+24,12,To businesses,127106
+24,13,To businesses,130032
+24,14,To businesses,183947
+24,15,To businesses,222754
+24,16,To businesses,323423
+24,17,To businesses,441412
+24,18,To businesses,562207
+24,19,To businesses,603869
+24,20,To businesses,680677
+24,21,To businesses,838501
+24,22,To businesses,1024556
+24,23,To businesses,1196265
+24,24,To businesses,1475125
+24,25,To businesses,2514000
+24,26,To businesses,3141143
+24,27,To businesses,3534185
+24,28,To businesses,3803438
+24,29,To businesses,4724132
+24,30,To businesses,5833318
+24,31,To businesses,5394902
+24,32,To businesses,5145327
+24,33,To businesses,6083226
+24,34,To businesses,6618744
+25,12,To businesses,39886914
+25,13,To businesses,39885033
+25,14,To businesses,65021952
+25,15,To businesses,89306095
+25,16,To businesses,119389372
+25,17,To businesses,150198940
+25,18,To businesses,183017599
+25,19,To businesses,208414479
+25,20,To businesses,237800370
+25,21,To businesses,275129628
+25,22,To businesses,331120980
+25,23,To businesses,394216870
+25,24,To businesses,472041275
+25,25,To businesses,533463941
+25,26,To businesses,583139376
+25,27,To businesses,653769361
+25,28,To businesses,672598864
+25,29,To businesses,746112659
+25,30,To businesses,785652801
+25,31,To businesses,841861625
+25,32,To businesses,889549627
+25,33,To businesses,932756499
+25,34,To businesses,923738221
+26,12,To businesses,1443581
+26,13,To businesses,1385293
+26,14,To businesses,2208281
+26,15,To businesses,2550628
+26,16,To businesses,3461076
+26,17,To businesses,4265431
+26,18,To businesses,5157180
+26,19,To businesses,5863846
+26,20,To businesses,6224977
+26,21,To businesses,6931355
+26,22,To businesses,7920199
+26,23,To businesses,8377582
+26,24,To businesses,8706366
+26,25,To businesses,9569219
+26,26,To businesses,10358162
+26,27,To businesses,10781586
+26,28,To businesses,11618519
+26,29,To businesses,11716317
+26,30,To businesses,12400209
+26,31,To businesses,12734340
+26,32,To businesses,13385336
+26,33,To businesses,14273998
+26,34,To businesses,15472946
+27,12,To businesses,10008900
+27,13,To businesses,11144498
+27,14,To businesses,16218466
+27,15,To businesses,19076362
+27,16,To businesses,25097722
+27,17,To businesses,34194211
+27,18,To businesses,43028061
+27,19,To businesses,49331250
+27,20,To businesses,51451166
+27,21,To businesses,65508285
+27,22,To businesses,74686189
+27,23,To businesses,81488251
+27,24,To businesses,81707832
+27,25,To businesses,103791454
+27,26,To businesses,112671341
+27,27,To businesses,119043043
+27,28,To businesses,127552368
+27,29,To businesses,135349462
+27,30,To businesses,147253055
+27,31,To businesses,152709681
+27,32,To businesses,156323287
+27,33,To businesses,176968809
+27,34,To businesses,196378830
+28,12,To businesses,91152365
+28,13,To businesses,90192431
+28,14,To businesses,155512206
+28,15,To businesses,182274484
+28,16,To businesses,249207437
+28,17,To businesses,309286081
+28,18,To businesses,374499257
+28,19,To businesses,426355884
+28,20,To businesses,478301186
+28,21,To businesses,586137559
+28,22,To businesses,696907330
+28,23,To businesses,760169113
+28,24,To businesses,910181233
+28,25,To businesses,1080979751
+28,26,To businesses,1159471272
+28,27,To businesses,1233463293
+28,28,To businesses,1225941832
+28,29,To businesses,1361793084
+28,30,To businesses,1471559131
+28,31,To businesses,1482912609
+28,32,To businesses,1529887412
+28,33,To businesses,1639275785
+28,34,To businesses,1763304491
+29,12,To businesses,153480
+29,13,To businesses,160006
+29,14,To businesses,234862
+29,15,To businesses,347103
+29,16,To businesses,483455
+29,17,To businesses,766320
+29,18,To businesses,918215
+29,19,To businesses,1044864
+29,20,To businesses,1136164
+29,21,To businesses,1696647
+29,22,To businesses,2004746
+29,23,To businesses,2139471
+29,24,To businesses,2665840
+29,25,To businesses,3596853
+29,26,To businesses,4040039
+29,27,To businesses,4792790
+29,28,To businesses,5355602
+29,29,To businesses,6402735
+29,30,To businesses,6777789
+29,31,To businesses,6862025
+29,32,To businesses,7607696
+29,33,To businesses,8719037
+29,34,To businesses,8687780
+30,12,To businesses,55184006
+30,13,To businesses,50846255
+30,14,To businesses,83456564
+30,15,To businesses,99367500
+30,16,To businesses,133533757
+30,17,To businesses,170116252
+30,18,To businesses,206948312
+30,19,To businesses,227776260
+30,20,To businesses,252046397
+30,21,To businesses,271653945
+30,22,To businesses,307301051
+30,23,To businesses,336363862
+30,24,To businesses,370440883
+30,25,To businesses,417547691
+30,26,To businesses,458580459
+30,27,To businesses,488070607
+30,28,To businesses,524381598
+30,29,To businesses,540167131
+30,30,To businesses,589397918
+30,31,To businesses,606536327
+30,32,To businesses,630192289
+30,33,To businesses,667642639
+30,34,To businesses,750253052
+31,12,To businesses,181674390
+31,13,To businesses,193360174
+31,14,To businesses,276644191
+31,15,To businesses,316270714
+31,16,To businesses,422012965
+31,17,To businesses,533356769
+31,18,To businesses,638075219
+31,19,To businesses,727397449
+31,20,To businesses,807980480
+31,21,To businesses,945635928
+31,22,To businesses,1103013563
+31,23,To businesses,1197673180
+31,24,To businesses,1318718383
+31,25,To businesses,1500188080
+31,26,To businesses,1637882726
+31,27,To businesses,1785244498
+31,28,To businesses,1855676564
+31,29,To businesses,1937172444
+31,30,To businesses,2078091958
+31,31,To businesses,2268697781
+31,32,To businesses,2320751024
+31,33,To businesses,2560637907
+31,34,To businesses,2680113148
+32,12,To businesses,548634
+32,13,To businesses,628463
+32,14,To businesses,823202
+32,15,To businesses,944059
+32,16,To businesses,1401056
+32,17,To businesses,1782176
+32,18,To businesses,2338359
+32,19,To businesses,2695646
+32,20,To businesses,3266101
+32,21,To businesses,3992703
+32,22,To businesses,4601060
+32,23,To businesses,5363050
+32,24,To businesses,5904516
+32,25,To businesses,7412685
+32,26,To businesses,7914763
+32,27,To businesses,8800063
+32,28,To businesses,10267509
+32,29,To businesses,10787436
+32,30,To businesses,11889161
+32,31,To businesses,11726652
+32,32,To businesses,12274659
+32,33,To businesses,12958118
+32,34,To businesses,14544334
+33,12,To businesses,89939335
+33,13,To businesses,93709752
+33,14,To businesses,141458681
+33,15,To businesses,177938209
+33,16,To businesses,241296678
+33,17,To businesses,322162022
+33,18,To businesses,391962498
+33,19,To businesses,459462505
+33,20,To businesses,521134716
+33,21,To businesses,651507954
+33,22,To businesses,747622088
+33,23,To businesses,869392341
+33,24,To businesses,989186934
+33,25,To businesses,1238837502
+33,26,To businesses,1332554852
+33,27,To businesses,1489948667
+33,28,To businesses,1524087525
+33,29,To businesses,1740462455
+33,30,To businesses,1840145039
+33,31,To businesses,1955108328
+33,32,To businesses,2003989823
+33,33,To businesses,2293024606
+33,34,To businesses,2370599783
+34,12,To businesses,9483409
+34,13,To businesses,9938227
+34,14,To businesses,14740374
+34,15,To businesses,18480818
+34,16,To businesses,23662761
+34,17,To businesses,34095311
+34,18,To businesses,38433164
+34,19,To businesses,43930404
+34,20,To businesses,46907377
+34,21,To businesses,62644014
+34,22,To businesses,64961081
+34,23,To businesses,73541105
+34,24,To businesses,76012656
+34,25,To businesses,101329050
+34,26,To businesses,100726911
+34,27,To businesses,108904701
+34,28,To businesses,111485158
+34,29,To businesses,132692694
+34,30,To businesses,129419380
+34,31,To businesses,132326331
+34,32,To businesses,132495130
+34,33,To businesses,163964261
+34,34,To businesses,162975194
+35,12,To businesses,38286845
+35,13,To businesses,41133183
+35,14,To businesses,57001307
+35,15,To businesses,67551823
+35,16,To businesses,92376770
+35,17,To businesses,119264274
+35,18,To businesses,147555161
+35,19,To businesses,168668806
+35,20,To businesses,200591201
+35,21,To businesses,249804214
+35,22,To businesses,298345848
+35,23,To businesses,354140336
+35,24,To businesses,403108218
+35,25,To businesses,499564293
+35,26,To businesses,554209559
+35,27,To businesses,636340603
+35,28,To businesses,677544402
+35,29,To businesses,764023386
+35,30,To businesses,845070081
+35,31,To businesses,878593910
+35,32,To businesses,929319640
+35,33,To businesses,1005841996
+35,34,To businesses,1059213253
+0,12,Person to person,130833
+0,13,Person to person,167435
+0,14,Person to person,231422
+0,15,Person to person,300209
+0,16,Person to person,397423
+0,17,Person to person,537340
+0,18,Person to person,698789
+0,19,Person to person,822471
+0,20,Person to person,882980
+0,21,Person to person,997058
+0,22,Person to person,1138133
+0,23,Person to person,1353803
+0,24,Person to person,1467728
+0,25,Person to person,1548283
+0,26,Person to person,1730844
+0,27,Person to person,1988874
+0,28,Person to person,2042168
+0,29,Person to person,1943344
+0,30,Person to person,2062721
+0,31,Person to person,2368365
+0,32,Person to person,2444181
+0,33,Person to person,2318395
+0,34,Person to person,2511051
+1,12,Person to person,187035752
+1,13,Person to person,244005532
+1,14,Person to person,283896229
+1,15,Person to person,288996866
+1,16,Person to person,359825164
+1,17,Person to person,402016237
+1,18,Person to person,442266221
+1,19,Person to person,470505491
+1,20,Person to person,515228601
+1,21,Person to person,573773696
+1,22,Person to person,623522468
+1,23,Person to person,673686762
+1,24,Person to person,722183330
+1,25,Person to person,748936609
+1,26,Person to person,803007628
+1,27,Person to person,872939105
+1,28,Person to person,926759367
+1,29,Person to person,935539501
+1,30,Person to person,979073292
+1,31,Person to person,1018086782
+1,32,Person to person,1077713980
+1,33,Person to person,1109707075
+1,34,Person to person,1151942886
+2,12,Person to person,717820
+2,13,Person to person,1019755
+2,14,Person to person,1295459
+2,15,Person to person,1394700
+2,16,Person to person,1814764
+2,17,Person to person,2362702
+2,18,Person to person,3089113
+2,19,Person to person,3542488
+2,20,Person to person,3962069
+2,21,Person to person,4985211
+2,22,Person to person,6019719
+2,23,Person to person,6810909
+2,24,Person to person,7377899
+2,25,Person to person,8264639
+2,26,Person to person,10063903
+2,27,Person to person,10737577
+2,28,Person to person,10857782
+2,29,Person to person,11005299
+2,30,Person to person,12684279
+2,31,Person to person,12859718
+2,32,Person to person,12775009
+2,33,Person to person,13494356
+2,34,Person to person,15237585
+3,12,Person to person,8037741
+3,13,Person to person,9999466
+3,14,Person to person,12915370
+3,15,Person to person,15760519
+3,16,Person to person,22622208
+3,17,Person to person,28055767
+3,18,Person to person,35183163
+3,19,Person to person,40692233
+3,20,Person to person,48450507
+3,21,Person to person,57867509
+3,22,Person to person,66738687
+3,23,Person to person,79931097
+3,24,Person to person,91156112
+3,25,Person to person,105567953
+3,26,Person to person,112086581
+3,27,Person to person,129253234
+3,28,Person to person,148257710
+3,29,Person to person,152460784
+3,30,Person to person,163168524
+3,31,Person to person,173912850
+3,32,Person to person,187964652
+3,33,Person to person,196477566
+3,34,Person to person,200007923
+4,12,Person to person,57601479
+4,13,Person to person,78237915
+4,14,Person to person,92724849
+4,15,Person to person,102626865
+4,16,Person to person,137367506
+4,17,Person to person,161392512
+4,18,Person to person,180096829
+4,19,Person to person,211334089
+4,20,Person to person,245637029
+4,21,Person to person,293573878
+4,22,Person to person,311733910
+4,23,Person to person,394950650
+4,24,Person to person,455919236
+4,25,Person to person,529175031
+4,26,Person to person,547856063
+4,27,Person to person,641897466
+4,28,Person to person,629038929
+4,29,Person to person,703844449
+4,30,Person to person,695549121
+4,31,Person to person,793555664
+4,32,Person to person,833487914
+4,33,Person to person,879874401
+4,34,Person to person,839047147
+5,12,Person to person,1088211
+5,13,Person to person,1110497
+5,14,Person to person,1505884
+5,15,Person to person,1508876
+5,16,Person to person,1784924
+5,17,Person to person,2128206
+5,18,Person to person,2527240
+5,19,Person to person,2607319
+5,20,Person to person,2723528
+5,21,Person to person,3155761
+5,22,Person to person,3525766
+5,23,Person to person,3600977
+5,24,Person to person,3544955
+5,25,Person to person,4105222
+5,26,Person to person,4542561
+5,27,Person to person,4741956
+5,28,Person to person,5030048
+5,29,Person to person,4978557
+5,30,Person to person,5537474
+5,31,Person to person,5748592
+5,32,Person to person,5753972
+5,33,Person to person,6189470
+5,34,Person to person,6848809
+6,12,Person to person,19316584
+6,13,Person to person,23437224
+6,14,Person to person,31909232
+6,15,Person to person,35131434
+6,16,Person to person,45584964
+6,17,Person to person,52204431
+6,18,Person to person,61107108
+6,19,Person to person,69413479
+6,20,Person to person,76789266
+6,21,Person to person,86943045
+6,22,Person to person,97126941
+6,23,Person to person,110933299
+6,24,Person to person,124650369
+6,25,Person to person,134770237
+6,26,Person to person,146277797
+6,27,Person to person,166440802
+6,28,Person to person,164285124
+6,29,Person to person,166802677
+6,30,Person to person,179010025
+6,31,Person to person,194816642
+6,32,Person to person,199909355
+6,33,Person to person,199041865
+6,34,Person to person,204214978
+7,12,Person to person,981563
+7,13,Person to person,1108625
+7,14,Person to person,1642468
+7,15,Person to person,1752030
+7,16,Person to person,2194931
+7,17,Person to person,2354655
+7,18,Person to person,2905787
+7,19,Person to person,3196176
+7,20,Person to person,3455321
+7,21,Person to person,3776627
+7,22,Person to person,4410140
+7,23,Person to person,5097316
+7,24,Person to person,5816338
+7,25,Person to person,6167656
+7,26,Person to person,6931855
+7,27,Person to person,7537976
+7,28,Person to person,7221487
+7,29,Person to person,7216216
+7,30,Person to person,8208256
+7,31,Person to person,8706241
+7,32,Person to person,9026170
+7,33,Person to person,8616843
+7,34,Person to person,9438396
+8,12,Person to person,46702955
+8,13,Person to person,48255308
+8,14,Person to person,67534917
+8,15,Person to person,69394557
+8,16,Person to person,84352873
+8,17,Person to person,97270927
+8,18,Person to person,114108021
+8,19,Person to person,121689844
+8,20,Person to person,134544771
+8,21,Person to person,150932258
+8,22,Person to person,166704530
+8,23,Person to person,184185421
+8,24,Person to person,196018058
+8,25,Person to person,219740879
+8,26,Person to person,242375284
+8,27,Person to person,261111396
+8,28,Person to person,270766003
+8,29,Person to person,270015501
+8,30,Person to person,293655235
+8,31,Person to person,299388404
+8,32,Person to person,296399539
+8,33,Person to person,306838191
+8,34,Person to person,332463585
+9,12,Person to person,2574988
+9,13,Person to person,2032902
+9,14,Person to person,2861832
+9,15,Person to person,4502621
+9,16,Person to person,5223491
+9,17,Person to person,5658819
+9,18,Person to person,6030389
+9,19,Person to person,7786510
+9,20,Person to person,8076526
+9,21,Person to person,8592814
+9,22,Person to person,8489626
+9,23,Person to person,10436608
+9,24,Person to person,10733878
+9,25,Person to person,10934962
+9,26,Person to person,10857503
+9,27,Person to person,13498885
+9,28,Person to person,14131627
+9,29,Person to person,12632826
+9,30,Person to person,12865476
+9,31,Person to person,14936827
+9,32,Person to person,15481410
+9,33,Person to person,14983673
+9,34,Person to person,15193174
+10,12,Person to person,35155051
+10,13,Person to person,39949396
+10,14,Person to person,54390293
+10,15,Person to person,56399845
+10,16,Person to person,74150580
+10,17,Person to person,82061815
+10,18,Person to person,100513268
+10,19,Person to person,108856133
+10,20,Person to person,121055664
+10,21,Person to person,132213776
+10,22,Person to person,151993907
+10,23,Person to person,167346113
+10,24,Person to person,188201304
+10,25,Person to person,199975569
+10,26,Person to person,225932859
+10,27,Person to person,244412869
+10,28,Person to person,261049938
+10,29,Person to person,251082446
+10,30,Person to person,289978000
+10,31,Person to person,305349338
+10,32,Person to person,333335610
+10,33,Person to person,330324037
+10,34,Person to person,376373599
+11,12,Person to person,43022006
+11,13,Person to person,51942602
+11,14,Person to person,66050125
+11,15,Person to person,67543542
+11,16,Person to person,85153388
+11,17,Person to person,96613876
+11,18,Person to person,113184007
+11,19,Person to person,117778439
+11,20,Person to person,128988482
+11,21,Person to person,147501959
+11,22,Person to person,156895804
+11,23,Person to person,175660164
+11,24,Person to person,188138732
+11,25,Person to person,214631303
+11,26,Person to person,231883044
+11,27,Person to person,245119637
+11,28,Person to person,248265982
+11,29,Person to person,259001315
+11,30,Person to person,276948829
+11,31,Person to person,286824452
+11,32,Person to person,288242452
+11,33,Person to person,302949383
+11,34,Person to person,326422015
+12,12,Person to person,3080132
+12,13,Person to person,3654848
+12,14,Person to person,4692458
+12,15,Person to person,4865930
+12,16,Person to person,5795846
+12,17,Person to person,7197331
+12,18,Person to person,7859922
+12,19,Person to person,8530434
+12,20,Person to person,8712826
+12,21,Person to person,10883052
+12,22,Person to person,10089367
+12,23,Person to person,11483554
+12,24,Person to person,11816852
+12,25,Person to person,14982368
+12,26,Person to person,14456119
+12,27,Person to person,15664730
+12,28,Person to person,16289890
+12,29,Person to person,17252603
+12,30,Person to person,16586359
+12,31,Person to person,18434338
+12,32,Person to person,18652821
+12,33,Person to person,21564394
+12,34,Person to person,21319712
+13,12,Person to person,2422378
+13,13,Person to person,3376159
+13,14,Person to person,4549759
+13,15,Person to person,4805709
+13,16,Person to person,6090704
+13,17,Person to person,8551984
+13,18,Person to person,10903528
+13,19,Person to person,11572484
+13,20,Person to person,12550695
+13,21,Person to person,18040047
+13,22,Person to person,20679778
+13,23,Person to person,21009113
+13,24,Person to person,21727328
+13,25,Person to person,30644374
+13,26,Person to person,35392152
+13,27,Person to person,37298358
+13,28,Person to person,37620630
+13,29,Person to person,42511800
+13,30,Person to person,46404338
+13,31,Person to person,47917355
+13,32,Person to person,46503195
+13,33,Person to person,55206052
+13,34,Person to person,60352039
+14,12,Person to person,22330559
+14,13,Person to person,28958156
+14,14,Person to person,36049192
+14,15,Person to person,40807294
+14,16,Person to person,53521439
+14,17,Person to person,61327193
+14,18,Person to person,70952996
+14,19,Person to person,80680000
+14,20,Person to person,92176742
+14,21,Person to person,107804978
+14,22,Person to person,116600180
+14,23,Person to person,139481501
+14,24,Person to person,157990766
+14,25,Person to person,176556980
+14,26,Person to person,185937852
+14,27,Person to person,211112198
+14,28,Person to person,216904868
+14,29,Person to person,231273756
+14,30,Person to person,239848372
+14,31,Person to person,257280435
+14,32,Person to person,266563753
+14,33,Person to person,274010191
+14,34,Person to person,272374781
+15,12,Person to person,189767892
+15,13,Person to person,213932224
+15,14,Person to person,284775729
+15,15,Person to person,299544336
+15,16,Person to person,378524434
+15,17,Person to person,438454375
+15,18,Person to person,506236100
+15,19,Person to person,542356761
+15,20,Person to person,596684637
+15,21,Person to person,655266669
+15,22,Person to person,733654998
+15,23,Person to person,796720335
+15,24,Person to person,854741628
+15,25,Person to person,911025984
+15,26,Person to person,985650830
+15,27,Person to person,1039717182
+15,28,Person to person,1107610457
+15,29,Person to person,1080287597
+15,30,Person to person,1116255213
+15,31,Person to person,1167109048
+15,32,Person to person,1205710715
+15,33,Person to person,1250633746
+15,34,Person to person,1326334999
+16,12,Person to person,16497214
+16,13,Person to person,17410034
+16,14,Person to person,24038832
+16,15,Person to person,25988637
+16,16,Person to person,32902484
+16,17,Person to person,35607788
+16,18,Person to person,42607631
+16,19,Person to person,45561057
+16,20,Person to person,46092010
+16,21,Person to person,48079475
+16,22,Person to person,51776040
+16,23,Person to person,54727019
+16,24,Person to person,54332511
+16,25,Person to person,56637815
+16,26,Person to person,64035147
+16,27,Person to person,69835587
+16,28,Person to person,73441722
+16,29,Person to person,67677636
+16,30,Person to person,75618258
+16,31,Person to person,82739665
+16,32,Person to person,83964124
+16,33,Person to person,82527448
+16,34,Person to person,99061507
+17,12,Person to person,194706
+17,13,Person to person,313050
+17,14,Person to person,479271
+17,15,Person to person,416036
+17,16,Person to person,490348
+17,17,Person to person,847046
+17,18,Person to person,1064875
+17,19,Person to person,900940
+17,20,Person to person,840723
+17,21,Person to person,1534520
+17,22,Person to person,1856334
+17,23,Person to person,1495868
+17,24,Person to person,1309880
+17,25,Person to person,2223303
+17,26,Person to person,2729278
+17,27,Person to person,2147484
+17,28,Person to person,1789370
+17,29,Person to person,2676016
+17,30,Person to person,3175450
+17,31,Person to person,2329612
+17,32,Person to person,2125414
+17,33,Person to person,3331223
+17,34,Person to person,3874304
+18,12,Person to person,6910
+18,13,Person to person,7419
+18,14,Person to person,10295
+18,15,Person to person,11408
+18,16,Person to person,14349
+18,17,Person to person,15622
+18,18,Person to person,16327
+18,19,Person to person,17973
+18,20,Person to person,20840
+18,21,Person to person,22867
+18,22,Person to person,26919
+18,23,Person to person,36239
+18,24,Person to person,40581
+18,25,Person to person,43383
+18,26,Person to person,48622
+18,27,Person to person,60510
+18,28,Person to person,76507
+18,29,Person to person,65743
+18,30,Person to person,66169
+18,31,Person to person,86831
+18,32,Person to person,100205
+18,33,Person to person,101796
+18,34,Person to person,110925
+19,12,Person to person,78279566
+19,13,Person to person,91032253
+19,14,Person to person,118679995
+19,15,Person to person,127810835
+19,16,Person to person,165503407
+19,17,Person to person,183118953
+19,18,Person to person,207152051
+19,19,Person to person,232104827
+19,20,Person to person,263468166
+19,21,Person to person,294078080
+19,22,Person to person,333168847
+19,23,Person to person,373938153
+19,24,Person to person,434331008
+19,25,Person to person,462519489
+19,26,Person to person,497539973
+19,27,Person to person,545431384
+19,28,Person to person,559249557
+19,29,Person to person,568967572
+19,30,Person to person,609772524
+19,31,Person to person,655981444
+19,32,Person to person,682818506
+19,33,Person to person,692355802
+19,34,Person to person,710329118
+20,12,Person to person,173584645
+20,13,Person to person,208494008
+20,14,Person to person,268139750
+20,15,Person to person,286423482
+20,16,Person to person,367923036
+20,17,Person to person,412391023
+20,18,Person to person,478474346
+20,19,Person to person,521994075
+20,20,Person to person,572302736
+20,21,Person to person,620451894
+20,22,Person to person,688980001
+20,23,Person to person,767862734
+20,24,Person to person,843776729
+20,25,Person to person,879434478
+20,26,Person to person,971225117
+20,27,Person to person,1061944663
+20,28,Person to person,1136127810
+20,29,Person to person,1133509660
+20,30,Person to person,1226322130
+20,31,Person to person,1311097640
+20,32,Person to person,1363409161
+20,33,Person to person,1389123843
+20,34,Person to person,1463582844
+21,12,Person to person,553294
+21,13,Person to person,635650
+21,14,Person to person,835511
+21,15,Person to person,855988
+21,16,Person to person,1104469
+21,17,Person to person,1198080
+21,18,Person to person,1481055
+21,19,Person to person,1609813
+21,20,Person to person,1714135
+21,21,Person to person,815435
+21,22,Person to person,450302
+21,23,Person to person,1100791
+21,24,Person to person,1933165
+21,25,Person to person,2523049
+21,26,Person to person,2962849
+21,27,Person to person,3014393
+21,28,Person to person,4012837
+21,29,Person to person,4212499
+21,30,Person to person,4683706
+21,31,Person to person,4810704
+21,32,Person to person,4986200
+21,33,Person to person,5042151
+21,34,Person to person,5985206
+22,12,Person to person,374973
+22,13,Person to person,422974
+22,14,Person to person,544751
+22,15,Person to person,686100
+22,16,Person to person,932731
+22,17,Person to person,1141224
+22,18,Person to person,1472843
+22,19,Person to person,1725693
+22,20,Person to person,2010002
+22,21,Person to person,2376705
+22,22,Person to person,2778556
+22,23,Person to person,3410871
+22,24,Person to person,3903641
+22,25,Person to person,4455087
+22,26,Person to person,5065670
+22,27,Person to person,6057301
+22,28,Person to person,6637505
+22,29,Person to person,6819794
+22,30,Person to person,7936464
+22,31,Person to person,8577148
+22,32,Person to person,9546670
+22,33,Person to person,9973916
+22,34,Person to person,9699053
+23,12,Person to person,177585
+23,13,Person to person,198301
+23,14,Person to person,249407
+23,15,Person to person,266273
+23,16,Person to person,333816
+23,17,Person to person,367719
+23,18,Person to person,441599
+23,19,Person to person,527741
+23,20,Person to person,601454
+23,21,Person to person,679572
+23,22,Person to person,734614
+23,23,Person to person,819882
+23,24,Person to person,860994
+23,25,Person to person,960517
+23,26,Person to person,1088181
+23,27,Person to person,1215748
+23,28,Person to person,1412817
+23,29,Person to person,1393032
+23,30,Person to person,1589619
+23,31,Person to person,1786077
+23,32,Person to person,1855867
+23,33,Person to person,2067137
+23,34,Person to person,2317941
+24,12,Person to person,419883
+24,13,Person to person,512516
+24,14,Person to person,649798
+24,15,Person to person,692273
+24,16,Person to person,877525
+24,17,Person to person,1018561
+24,18,Person to person,1260750
+24,19,Person to person,1392790
+24,20,Person to person,1539803
+24,21,Person to person,1655450
+24,22,Person to person,1932631
+24,23,Person to person,2151924
+24,24,Person to person,2296558
+24,25,Person to person,2698781
+24,26,Person to person,3223455
+24,27,Person to person,3646828
+24,28,Person to person,3745885
+24,29,Person to person,3898002
+24,30,Person to person,4458684
+24,31,Person to person,4922948
+24,32,Person to person,5009814
+24,33,Person to person,5388614
+24,34,Person to person,5759159
+25,12,Person to person,56168577
+25,13,Person to person,70199957
+25,14,Person to person,88531048
+25,15,Person to person,97365421
+25,16,Person to person,121543612
+25,17,Person to person,138799315
+25,18,Person to person,159103433
+25,19,Person to person,178318278
+25,20,Person to person,198718809
+25,21,Person to person,217465779
+25,22,Person to person,239483197
+25,23,Person to person,283368515
+25,24,Person to person,328186502
+25,25,Person to person,342454314
+25,26,Person to person,372510527
+25,27,Person to person,418474939
+25,28,Person to person,427880801
+25,29,Person to person,429202554
+25,30,Person to person,451228084
+25,31,Person to person,486153705
+25,32,Person to person,516558572
+25,33,Person to person,507336215
+25,34,Person to person,500044403
+26,12,Person to person,1252418
+26,13,Person to person,1279040
+26,14,Person to person,1758454
+26,15,Person to person,1825625
+26,16,Person to person,2317321
+26,17,Person to person,2582879
+26,18,Person to person,2958867
+26,19,Person to person,3142120
+26,20,Person to person,3258866
+26,21,Person to person,3459724
+26,22,Person to person,3709860
+26,23,Person to person,3866931
+26,24,Person to person,3982272
+26,25,Person to person,4169309
+26,26,Person to person,4543301
+26,27,Person to person,4665679
+26,28,Person to person,5027320
+26,29,Person to person,4859467
+26,30,Person to person,5067996
+26,31,Person to person,5170739
+26,32,Person to person,5457257
+26,33,Person to person,5456184
+26,34,Person to person,5970222
+27,12,Person to person,11070488
+27,13,Person to person,13202084
+27,14,Person to person,16413165
+27,15,Person to person,17253838
+27,16,Person to person,21331370
+27,17,Person to person,24605671
+27,18,Person to person,29796417
+27,19,Person to person,32553199
+27,20,Person to person,33559001
+27,21,Person to person,39137930
+27,22,Person to person,43206798
+27,23,Person to person,47207197
+27,24,Person to person,46625283
+27,25,Person to person,53076867
+27,26,Person to person,58951692
+27,27,Person to person,64059597
+27,28,Person to person,68035690
+27,29,Person to person,66681507
+27,30,Person to person,72569615
+27,31,Person to person,78882931
+27,32,Person to person,80997955
+27,33,Person to person,86235320
+27,34,Person to person,94566853
+28,12,Person to person,111107699
+28,13,Person to person,132454889
+28,14,Person to person,175069182
+28,15,Person to person,179543868
+28,16,Person to person,230002464
+28,17,Person to person,248313762
+28,18,Person to person,289727149
+28,19,Person to person,317940780
+28,20,Person to person,353143283
+28,21,Person to person,389689144
+28,22,Person to person,438636047
+28,23,Person to person,484389540
+28,24,Person to person,566598111
+28,25,Person to person,603687650
+28,26,Person to person,638890431
+28,27,Person to person,672386566
+28,28,Person to person,665402771
+28,29,Person to person,674572899
+28,30,Person to person,706351073
+28,31,Person to person,731137692
+28,32,Person to person,751360343
+28,33,Person to person,762303898
+28,34,Person to person,801205621
+29,12,Person to person,436996
+29,13,Person to person,496633
+29,14,Person to person,641409
+29,15,Person to person,766037
+29,16,Person to person,946961
+29,17,Person to person,1270954
+29,18,Person to person,1454342
+29,19,Person to person,1598547
+29,20,Person to person,1725226
+29,21,Person to person,2144313
+29,22,Person to person,2132175
+29,23,Person to person,2130107
+29,24,Person to person,2446211
+29,25,Person to person,2862938
+29,26,Person to person,3059339
+29,27,Person to person,3463436
+29,28,Person to person,3649693
+29,29,Person to person,3900931
+29,30,Person to person,4192100
+29,31,Person to person,4339229
+29,32,Person to person,4721228
+29,33,Person to person,5266430
+29,34,Person to person,5308991
+30,12,Person to person,56209553
+30,13,Person to person,58488704
+30,14,Person to person,80872706
+30,15,Person to person,86906217
+30,16,Person to person,111499213
+30,17,Person to person,128465769
+30,18,Person to person,150895801
+30,19,Person to person,160182520
+30,20,Person to person,169078610
+30,21,Person to person,180963627
+30,22,Person to person,198443890
+30,23,Person to person,208447240
+30,24,Person to person,219014310
+30,25,Person to person,232646050
+30,26,Person to person,261752730
+30,27,Person to person,272558373
+30,28,Person to person,286554114
+30,29,Person to person,277697186
+30,30,Person to person,301171264
+30,31,Person to person,310141970
+30,32,Person to person,321088498
+30,33,Person to person,318715551
+30,34,Person to person,363600056
+31,12,Person to person,166657150
+31,13,Person to person,209768440
+31,14,Person to person,252405062
+31,15,Person to person,268871846
+31,16,Person to person,333860206
+31,17,Person to person,385083123
+31,18,Person to person,437894151
+31,19,Person to person,483151075
+31,20,Person to person,522531494
+31,21,Person to person,592921662
+31,22,Person to person,646881028
+31,23,Person to person,695650059
+31,24,Person to person,734914725
+31,25,Person to person,782308152
+31,26,Person to person,841561320
+31,27,Person to person,905792395
+31,28,Person to person,958239626
+31,29,Person to person,962138565
+31,30,Person to person,1003412650
+31,31,Person to person,1062691144
+31,32,Person to person,1085668689
+31,33,Person to person,1143923545
+31,34,Person to person,1190704682
+32,12,Person to person,841592
+32,13,Person to person,953822
+32,14,Person to person,1152547
+32,15,Person to person,1220840
+32,16,Person to person,1605926
+32,17,Person to person,1895868
+32,18,Person to person,2395190
+32,19,Person to person,2557126
+32,20,Person to person,3052408
+32,21,Person to person,3251151
+32,22,Person to person,3675914
+32,23,Person to person,3991339
+32,24,Person to person,4244206
+32,25,Person to person,4532604
+32,26,Person to person,5092683
+32,27,Person to person,5671226
+32,28,Person to person,6475520
+32,29,Person to person,6198843
+32,30,Person to person,7108559
+32,31,Person to person,7390643
+32,32,Person to person,7907062
+32,33,Person to person,7972133
+32,34,Person to person,8995718
+33,12,Person to person,94609938
+33,13,Person to person,116290503
+33,14,Person to person,145996374
+33,15,Person to person,164806510
+33,16,Person to person,215231907
+33,17,Person to person,254989934
+33,18,Person to person,295516731
+33,19,Person to person,337143421
+33,20,Person to person,384567010
+33,21,Person to person,447701272
+33,22,Person to person,489387714
+33,23,Person to person,576483752
+33,24,Person to person,653033237
+33,25,Person to person,736075778
+33,26,Person to person,784233917
+33,27,Person to person,880393026
+33,28,Person to person,904244198
+33,29,Person to person,946221765
+33,30,Person to person,968602273
+33,31,Person to person,1056307689
+33,32,Person to person,1088285716
+33,33,Person to person,1167703027
+33,34,Person to person,1172523551
+34,12,Person to person,8249581
+34,13,Person to person,9520718
+34,14,Person to person,12313894
+34,15,Person to person,13030803
+34,16,Person to person,15762028
+34,17,Person to person,19583241
+34,18,Person to person,21811880
+34,19,Person to person,23524459
+34,20,Person to person,25042420
+34,21,Person to person,31621034
+34,22,Person to person,32160873
+34,23,Person to person,36002854
+34,24,Person to person,37475805
+34,25,Person to person,46074342
+34,26,Person to person,46985206
+34,27,Person to person,50703178
+34,28,Person to person,51173488
+34,29,Person to person,56901615
+34,30,Person to person,55559813
+34,31,Person to person,58829901
+34,32,Person to person,59360705
+34,33,Person to person,69429535
+34,34,Person to person,68594837
+35,12,Person to person,51079144
+35,13,Person to person,61512765
+35,14,Person to person,79783224
+35,15,Person to person,87580931
+35,16,Person to person,115561007
+35,17,Person to person,135617157
+35,18,Person to person,164053490
+35,19,Person to person,177653143
+35,20,Person to person,209283878
+35,21,Person to person,240193606
+35,22,Person to person,270924969
+35,23,Person to person,317862227
+35,24,Person to person,355342023
+35,25,Person to person,393501626
+35,26,Person to person,436505032
+35,27,Person to person,493207369
+35,28,Person to person,517424510
+35,29,Person to person,534561791
+35,30,Person to person,575352040
+35,31,Person to person,603154869
+35,32,Person to person,643075471
+35,33,Person to person,653298215
+35,34,Person to person,676360042
+0,12,Bills,99269
+0,13,Bills,166972
+0,14,Bills,186637
+0,15,Bills,162945
+0,16,Bills,204932
+0,17,Bills,253200
+0,18,Bills,312058
+0,19,Bills,310348
+0,20,Bills,312565
+0,21,Bills,349028
+0,22,Bills,360081
+0,23,Bills,362786
+0,24,Bills,377365
+0,25,Bills,417077
+0,26,Bills,434919
+0,27,Bills,453059
+0,28,Bills,476805
+0,29,Bills,478132
+0,30,Bills,484457
+0,31,Bills,521632
+0,32,Bills,527121
+0,33,Bills,519101
+0,34,Bills,522944
+1,12,Bills,51307542
+1,13,Bills,69008588
+1,14,Bills,73567732
+1,15,Bills,64264055
+1,16,Bills,70133038
+1,17,Bills,81131062
+1,18,Bills,89069693
+1,19,Bills,91912723
+1,20,Bills,96759239
+1,21,Bills,107815790
+1,22,Bills,113563012
+1,23,Bills,114111280
+1,24,Bills,120349511
+1,25,Bills,128360994
+1,26,Bills,128090297
+1,27,Bills,135289441
+1,28,Bills,146913770
+1,29,Bills,149776958
+1,30,Bills,146091968
+1,31,Bills,147848451
+1,32,Bills,156804770
+1,33,Bills,157632055
+1,34,Bills,162002814
+2,12,Bills,525290
+2,13,Bills,749967
+2,14,Bills,812004
+2,15,Bills,761738
+2,16,Bills,854235
+2,17,Bills,982108
+2,18,Bills,1108609
+2,19,Bills,1178436
+2,20,Bills,1260713
+2,21,Bills,1413721
+2,22,Bills,1515279
+2,23,Bills,1565683
+2,24,Bills,1761139
+2,25,Bills,1906208
+2,26,Bills,2058012
+2,27,Bills,2084116
+2,28,Bills,2299656
+2,29,Bills,2235425
+2,30,Bills,2317779
+2,31,Bills,2328499
+2,32,Bills,2412789
+2,33,Bills,2447416
+2,34,Bills,2523120
+3,12,Bills,5700478
+3,13,Bills,8502474
+3,14,Bills,9291264
+3,15,Bills,9233797
+3,16,Bills,10408631
+3,17,Bills,12166210
+3,18,Bills,14185524
+3,19,Bills,15240015
+3,20,Bills,17044791
+3,21,Bills,19532756
+3,22,Bills,20749479
+3,23,Bills,20524429
+3,24,Bills,22782397
+3,25,Bills,25314244
+3,26,Bills,26379142
+3,27,Bills,25832036
+3,28,Bills,31062214
+3,29,Bills,31747436
+3,30,Bills,33608696
+3,31,Bills,32082813
+3,32,Bills,35281902
+3,33,Bills,37936564
+3,34,Bills,39897557
+4,12,Bills,20899510
+4,13,Bills,32501986
+4,14,Bills,31570844
+4,15,Bills,28850796
+4,16,Bills,31793367
+4,17,Bills,40232225
+4,18,Bills,45468409
+4,19,Bills,48045808
+4,20,Bills,54933265
+4,21,Bills,65606677
+4,22,Bills,68033312
+4,23,Bills,73025892
+4,24,Bills,86165652
+4,25,Bills,99126252
+4,26,Bills,96191519
+4,27,Bills,97440319
+4,28,Bills,101340524
+4,29,Bills,109613379
+4,30,Bills,105850547
+4,31,Bills,109996353
+4,32,Bills,112264306
+4,33,Bills,113963936
+4,34,Bills,112608860
+5,12,Bills,473914
+5,13,Bills,552658
+5,14,Bills,639374
+5,15,Bills,547261
+5,16,Bills,586867
+5,17,Bills,663607
+5,18,Bills,765462
+5,19,Bills,755871
+5,20,Bills,779399
+5,21,Bills,845048
+5,22,Bills,888688
+5,23,Bills,839308
+5,24,Bills,845616
+5,25,Bills,945062
+5,26,Bills,1018070
+5,27,Bills,1013894
+5,28,Bills,1115029
+5,29,Bills,1030151
+5,30,Bills,1105728
+5,31,Bills,1093710
+5,32,Bills,1138785
+5,33,Bills,1109237
+5,34,Bills,1178381
+6,12,Bills,10222266
+6,13,Bills,14858951
+6,14,Bills,15486870
+6,15,Bills,13634340
+6,16,Bills,15340629
+6,17,Bills,18004384
+6,18,Bills,20317816
+6,19,Bills,21052451
+6,20,Bills,23918375
+6,21,Bills,27053139
+6,22,Bills,27931179
+6,23,Bills,28461939
+6,24,Bills,32670030
+6,25,Bills,36083364
+6,26,Bills,36086655
+6,27,Bills,37316174
+6,28,Bills,41684435
+6,29,Bills,42493171
+6,30,Bills,41810158
+6,31,Bills,41418377
+6,32,Bills,44200445
+6,33,Bills,44653852
+6,34,Bills,43814263
+7,12,Bills,517520
+7,13,Bills,640807
+7,14,Bills,761155
+7,15,Bills,668701
+7,16,Bills,685309
+7,17,Bills,750002
+7,18,Bills,928626
+7,19,Bills,926056
+7,20,Bills,985895
+7,21,Bills,1059690
+7,22,Bills,1162740
+7,23,Bills,1206838
+7,24,Bills,1392162
+7,25,Bills,1482566
+7,26,Bills,1543426
+7,27,Bills,1552401
+7,28,Bills,1562980
+7,29,Bills,1527743
+7,30,Bills,1690805
+7,31,Bills,1645644
+7,32,Bills,1680935
+7,33,Bills,1527516
+7,34,Bills,1628864
+8,12,Bills,16835054
+8,13,Bills,18473500
+8,14,Bills,22523596
+8,15,Bills,19381497
+8,16,Bills,20602963
+8,17,Bills,24135356
+8,18,Bills,28810329
+8,19,Bills,29427236
+8,20,Bills,32210985
+8,21,Bills,35543813
+8,22,Bills,38169781
+8,23,Bills,38030327
+8,24,Bills,41003547
+8,25,Bills,45492460
+8,26,Bills,49397556
+8,27,Bills,51136394
+8,28,Bills,58066232
+8,29,Bills,56078668
+8,30,Bills,61548053
+8,31,Bills,61435469
+8,32,Bills,61742114
+8,33,Bills,62188327
+8,34,Bills,67038572
+9,12,Bills,978889
+9,13,Bills,1136351
+9,14,Bills,1267079
+9,15,Bills,1323738
+9,16,Bills,1394762
+9,17,Bills,1565643
+9,18,Bills,1681161
+9,19,Bills,1856794
+9,20,Bills,1908727
+9,21,Bills,2043786
+9,22,Bills,2057103
+9,23,Bills,2163377
+9,24,Bills,2285672
+9,25,Bills,2371417
+9,26,Bills,2395328
+9,27,Bills,2589479
+9,28,Bills,2867963
+9,29,Bills,2669494
+9,30,Bills,2665063
+9,31,Bills,2775581
+9,32,Bills,2855777
+9,33,Bills,2736896
+9,34,Bills,2737703
+10,12,Bills,21245003
+10,13,Bills,27647135
+10,14,Bills,30725112
+10,15,Bills,27265731
+10,16,Bills,29300212
+10,17,Bills,33804215
+10,18,Bills,40067690
+10,19,Bills,40928065
+10,20,Bills,43825872
+10,21,Bills,47973734
+10,22,Bills,50932042
+10,23,Bills,51225825
+10,24,Bills,56638527
+10,25,Bills,60516982
+10,26,Bills,64160595
+10,27,Bills,64354451
+10,28,Bills,71901303
+10,29,Bills,66134130
+10,30,Bills,71326567
+10,31,Bills,70450414
+10,32,Bills,73998228
+10,33,Bills,70381232
+10,34,Bills,75147680
+11,12,Bills,15942911
+11,13,Bills,20392290
+11,14,Bills,22571715
+11,15,Bills,20117157
+11,16,Bills,23133103
+11,17,Bills,26335681
+11,18,Bills,30545383
+11,19,Bills,31355451
+11,20,Bills,34370284
+11,21,Bills,37873831
+11,22,Bills,38692273
+11,23,Bills,40280339
+11,24,Bills,44836765
+11,25,Bills,49105924
+11,26,Bills,51465693
+11,27,Bills,52743722
+11,28,Bills,56985955
+11,29,Bills,55088912
+11,30,Bills,58279648
+11,31,Bills,58933440
+11,32,Bills,60386295
+11,33,Bills,59580774
+11,34,Bills,62018263
+12,12,Bills,2606950
+12,13,Bills,3693667
+12,14,Bills,3705835
+12,15,Bills,3104536
+12,16,Bills,3274250
+12,17,Bills,3748312
+12,18,Bills,4191848
+12,19,Bills,3996602
+12,20,Bills,4052173
+12,21,Bills,4460264
+12,22,Bills,4275412
+12,23,Bills,4080214
+12,24,Bills,4160326
+12,25,Bills,4924706
+12,26,Bills,4690964
+12,27,Bills,4538144
+12,28,Bills,5175278
+12,29,Bills,5031057
+12,30,Bills,4977567
+12,31,Bills,4856000
+12,32,Bills,5034304
+12,33,Bills,5304226
+12,34,Bills,5205204
+13,12,Bills,2575293
+13,13,Bills,3921511
+13,14,Bills,4492677
+13,15,Bills,4185175
+13,16,Bills,4507844
+13,17,Bills,5709975
+13,18,Bills,6805168
+13,19,Bills,7329984
+13,20,Bills,7886467
+13,21,Bills,9735287
+13,22,Bills,11048892
+13,23,Bills,10731946
+13,24,Bills,10129715
+13,25,Bills,12818698
+13,26,Bills,13248428
+13,27,Bills,12993535
+13,28,Bills,14639948
+13,29,Bills,14916288
+13,30,Bills,15255239
+13,31,Bills,14940519
+13,32,Bills,14375967
+13,33,Bills,15060953
+13,34,Bills,16456863
+14,12,Bills,8783677
+14,13,Bills,13484679
+14,14,Bills,14028016
+14,15,Bills,12830291
+14,16,Bills,14341518
+14,17,Bills,17487019
+14,18,Bills,20077026
+14,19,Bills,20742620
+14,20,Bills,23350115
+14,21,Bills,26784523
+14,22,Bills,27164590
+14,23,Bills,28030186
+14,24,Bills,31791598
+14,25,Bills,35450575
+14,26,Bills,34315977
+14,27,Bills,35557816
+14,28,Bills,39049753
+14,29,Bills,40418780
+14,30,Bills,40092792
+14,31,Bills,40169634
+14,32,Bills,42553181
+14,33,Bills,42637464
+14,34,Bills,42019701
+15,12,Bills,53754469
+15,13,Bills,73595718
+15,14,Bills,79090457
+15,15,Bills,73377637
+15,16,Bills,84078680
+15,17,Bills,100400772
+15,18,Bills,114818294
+15,19,Bills,120746351
+15,20,Bills,126994552
+15,21,Bills,143163466
+15,22,Bills,149411413
+15,23,Bills,153913609
+15,24,Bills,162229165
+15,25,Bills,173336590
+15,26,Bills,179701829
+15,27,Bills,184563072
+15,28,Bills,195201067
+15,29,Bills,197160334
+15,30,Bills,191298984
+15,31,Bills,193787780
+15,32,Bills,197107980
+15,33,Bills,207964808
+15,34,Bills,216517521
+16,12,Bills,9833672
+16,13,Bills,15125247
+16,14,Bills,15339519
+16,15,Bills,13172187
+16,16,Bills,14362158
+16,17,Bills,15904350
+16,18,Bills,18095993
+16,19,Bills,18411745
+16,20,Bills,17588686
+16,21,Bills,18893067
+16,22,Bills,19155551
+16,23,Bills,18228626
+16,24,Bills,17944266
+16,25,Bills,18664818
+16,26,Bills,19738562
+16,27,Bills,19803441
+16,28,Bills,21026262
+16,29,Bills,19819864
+16,30,Bills,20137871
+16,31,Bills,20746377
+16,32,Bills,20551782
+16,33,Bills,20176010
+16,34,Bills,21222251
+17,12,Bills,94672
+17,13,Bills,141433
+17,14,Bills,181030
+17,15,Bills,155738
+17,16,Bills,168329
+17,17,Bills,256115
+17,18,Bills,302983
+17,19,Bills,262043
+17,20,Bills,247516
+17,21,Bills,424429
+17,22,Bills,515323
+17,23,Bills,403359
+17,24,Bills,332052
+17,25,Bills,524781
+17,26,Bills,641721
+17,27,Bills,509252
+17,28,Bills,508051
+17,29,Bills,632290
+17,30,Bills,714259
+17,31,Bills,543512
+17,32,Bills,474318
+17,33,Bills,655593
+17,34,Bills,806901
+18,12,Bills,5199
+18,13,Bills,9953
+18,14,Bills,9413
+18,15,Bills,8630
+18,16,Bills,9168
+18,17,Bills,9662
+18,18,Bills,9825
+18,19,Bills,10108
+18,20,Bills,11361
+18,21,Bills,11701
+18,22,Bills,12070
+18,23,Bills,14053
+18,24,Bills,14177
+18,25,Bills,15133
+18,26,Bills,15283
+18,27,Bills,17263
+18,28,Bills,23504
+18,29,Bills,19414
+18,30,Bills,19303
+18,31,Bills,20396
+18,32,Bills,21957
+18,33,Bills,20691
+18,34,Bills,20328
+19,12,Bills,29616287
+19,13,Bills,43800755
+19,14,Bills,43359373
+19,15,Bills,38984765
+19,16,Bills,45034736
+19,17,Bills,52798619
+19,18,Bills,59670715
+19,19,Bills,61984859
+19,20,Bills,71618700
+19,21,Bills,81019878
+19,22,Bills,85637152
+19,23,Bills,88108658
+19,24,Bills,101620697
+19,25,Bills,109715950
+19,26,Bills,110364227
+19,27,Bills,111609384
+19,28,Bills,123203106
+19,29,Bills,125078312
+19,30,Bills,126262681
+19,31,Bills,127339599
+19,32,Bills,134791979
+19,33,Bills,134905941
+19,34,Bills,132940035
+20,12,Bills,72955854
+20,13,Bills,95323220
+20,14,Bills,104019441
+20,15,Bills,93550357
+20,16,Bills,104698822
+20,17,Bills,120605573
+20,18,Bills,135060465
+20,19,Bills,138571543
+20,20,Bills,149306143
+20,21,Bills,164636686
+20,22,Bills,171877423
+20,23,Bills,172844886
+20,24,Bills,188720337
+20,25,Bills,201364193
+20,26,Bills,213922255
+20,27,Bills,218025062
+20,28,Bills,237921594
+20,29,Bills,241776924
+20,30,Bills,250631747
+20,31,Bills,254520674
+20,32,Bills,265080469
+20,33,Bills,262324547
+20,34,Bills,268219749
+21,12,Bills,377533
+21,13,Bills,550077
+21,14,Bills,600525
+21,15,Bills,558055
+21,16,Bills,642874
+21,17,Bills,607690
+21,18,Bills,657815
+21,19,Bills,678547
+21,20,Bills,647485
+21,21,Bills,298692
+21,22,Bills,203970
+21,23,Bills,414045
+21,24,Bills,660502
+21,25,Bills,732578
+21,26,Bills,755221
+21,27,Bills,660774
+21,28,Bills,874183
+21,29,Bills,845312
+21,30,Bills,850824
+21,31,Bills,829488
+21,32,Bills,881023
+21,33,Bills,865449
+21,34,Bills,925380
+22,12,Bills,350046
+22,13,Bills,510243
+22,14,Bills,548454
+22,15,Bills,523584
+22,16,Bills,556173
+22,17,Bills,614032
+22,18,Bills,718391
+22,19,Bills,747069
+22,20,Bills,837947
+22,21,Bills,896548
+22,22,Bills,944086
+22,23,Bills,982808
+22,24,Bills,1088583
+22,25,Bills,1191791
+22,26,Bills,1257525
+22,27,Bills,1333935
+22,28,Bills,1560086
+22,29,Bills,1478014
+22,30,Bills,1597432
+22,31,Bills,1578904
+22,32,Bills,1539820
+22,33,Bills,1590783
+22,34,Bills,1612779
+23,12,Bills,138912
+23,13,Bills,196749
+23,14,Bills,212555
+23,15,Bills,191265
+23,16,Bills,208246
+23,17,Bills,201375
+23,18,Bills,222267
+23,19,Bills,229803
+23,20,Bills,238353
+23,21,Bills,248570
+23,22,Bills,246931
+23,23,Bills,245116
+23,24,Bills,250134
+23,25,Bills,257673
+23,26,Bills,274563
+23,27,Bills,276280
+23,28,Bills,337939
+23,29,Bills,312219
+23,30,Bills,336226
+23,31,Bills,337628
+23,32,Bills,336079
+23,33,Bills,331711
+23,34,Bills,339208
+24,12,Bills,330764
+24,13,Bills,464803
+24,14,Bills,482981
+24,15,Bills,454766
+24,16,Bills,508927
+24,17,Bills,514039
+24,18,Bills,574188
+24,19,Bills,583848
+24,20,Bills,613668
+24,21,Bills,597510
+24,22,Bills,624443
+24,23,Bills,605199
+24,24,Bills,640783
+24,25,Bills,684389
+24,26,Bills,763284
+24,27,Bills,771268
+24,28,Bills,868332
+24,29,Bills,835279
+24,30,Bills,888870
+24,31,Bills,854785
+24,32,Bills,874824
+24,33,Bills,886486
+24,34,Bills,888543
+25,12,Bills,19039161
+25,13,Bills,28140708
+25,14,Bills,29812656
+25,15,Bills,25597121
+25,16,Bills,27978744
+25,17,Bills,33379972
+25,18,Bills,38473266
+25,19,Bills,39048175
+25,20,Bills,43529534
+25,21,Bills,47971872
+25,22,Bills,50250704
+25,23,Bills,52426671
+25,24,Bills,62179031
+25,25,Bills,65817736
+25,26,Bills,67338953
+25,27,Bills,69451360
+25,28,Bills,73948513
+25,29,Bills,78154888
+25,30,Bills,77391433
+25,31,Bills,77443479
+25,32,Bills,81743696
+25,33,Bills,83037296
+25,34,Bills,80193823
+26,12,Bills,432222
+26,13,Bills,571970
+26,14,Bills,623569
+26,15,Bills,556670
+26,16,Bills,576190
+26,17,Bills,641663
+26,18,Bills,732350
+26,19,Bills,742089
+26,20,Bills,733646
+26,21,Bills,802559
+26,22,Bills,834650
+26,23,Bills,830139
+26,24,Bills,831332
+26,25,Bills,872339
+26,26,Bills,919708
+26,27,Bills,929550
+26,28,Bills,966872
+26,29,Bills,920231
+26,30,Bills,933390
+26,31,Bills,952014
+26,32,Bills,948358
+26,33,Bills,941727
+26,34,Bills,970296
+27,12,Bills,6390774
+27,13,Bills,8335415
+27,14,Bills,9024573
+27,15,Bills,8060225
+27,16,Bills,9159479
+27,17,Bills,10670260
+27,18,Bills,12523896
+27,19,Bills,12821570
+27,20,Bills,13143670
+27,21,Bills,14366193
+27,22,Bills,14957827
+27,23,Bills,14745378
+27,24,Bills,14840154
+27,25,Bills,15990098
+27,26,Bills,16691176
+27,27,Bills,16909420
+27,28,Bills,19112840
+27,29,Bills,17550075
+27,30,Bills,18471295
+27,31,Bills,18984611
+27,32,Bills,19640341
+27,33,Bills,19159944
+27,34,Bills,19843873
+28,12,Bills,38694713
+28,13,Bills,51789864
+28,14,Bills,53490251
+28,15,Bills,48371763
+28,16,Bills,56318976
+28,17,Bills,63079382
+28,18,Bills,72804376
+28,19,Bills,76699563
+28,20,Bills,87654297
+28,21,Bills,97266041
+28,22,Bills,101501052
+28,23,Bills,106407366
+28,24,Bills,123778868
+28,25,Bills,134036249
+28,26,Bills,134482860
+28,27,Bills,134791141
+28,28,Bills,143752639
+28,29,Bills,144038201
+28,30,Bills,145697952
+28,31,Bills,145740845
+28,32,Bills,153879554
+28,33,Bills,151848846
+28,34,Bills,151717752
+29,12,Bills,289217
+29,13,Bills,408180
+29,14,Bills,418872
+29,15,Bills,384951
+29,16,Bills,404118
+29,17,Bills,474966
+29,18,Bills,531908
+29,19,Bills,549517
+29,20,Bills,540109
+29,21,Bills,596642
+29,22,Bills,603240
+29,23,Bills,572923
+29,24,Bills,623826
+29,25,Bills,666213
+29,26,Bills,738457
+29,27,Bills,765750
+29,28,Bills,847175
+29,29,Bills,853169
+29,30,Bills,911937
+29,31,Bills,920936
+29,32,Bills,958880
+29,33,Bills,970777
+29,34,Bills,960837
+30,12,Bills,24308721
+30,13,Bills,33606899
+30,14,Bills,36222902
+30,15,Bills,32518385
+30,16,Bills,33014685
+30,17,Bills,39544405
+30,18,Bills,45832819
+30,19,Bills,47329274
+30,20,Bills,46919825
+30,21,Bills,51542857
+30,22,Bills,52970605
+30,23,Bills,53010030
+30,24,Bills,53629398
+30,25,Bills,57183613
+30,26,Bills,61174987
+30,27,Bills,62311789
+30,28,Bills,64768769
+30,29,Bills,62179306
+30,30,Bills,63869623
+30,31,Bills,65358581
+30,32,Bills,63942573
+30,33,Bills,62934777
+30,34,Bills,64674225
+31,12,Bills,44128809
+31,13,Bills,57938162
+31,14,Bills,63692205
+31,15,Bills,57265743
+31,16,Bills,64419623
+31,17,Bills,74769332
+31,18,Bills,85263291
+31,19,Bills,88183985
+31,20,Bills,94109699
+31,21,Bills,105486872
+31,22,Bills,111964832
+31,23,Bills,112690584
+31,24,Bills,116600513
+31,25,Bills,121387058
+31,26,Bills,128384944
+31,27,Bills,133221680
+31,28,Bills,143755048
+31,29,Bills,145148278
+31,30,Bills,147360477
+31,31,Bills,153727384
+31,32,Bills,164767985
+31,33,Bills,173670988
+31,34,Bills,178383175
+32,12,Bills,622318
+32,13,Bills,846661
+32,14,Bills,900667
+32,15,Bills,832667
+32,16,Bills,834523
+32,17,Bills,919982
+32,18,Bills,1080703
+32,19,Bills,1108002
+32,20,Bills,1246464
+32,21,Bills,1274385
+32,22,Bills,1354567
+32,23,Bills,1353229
+32,24,Bills,1432777
+32,25,Bills,1547478
+32,26,Bills,1567960
+32,27,Bills,1563293
+32,28,Bills,1879048
+32,29,Bills,1766947
+32,30,Bills,1794173
+32,31,Bills,1796441
+32,32,Bills,1915529
+32,33,Bills,1932743
+32,34,Bills,1969100
+33,12,Bills,42868220
+33,13,Bills,63727920
+33,14,Bills,63220283
+33,15,Bills,57980385
+33,16,Bills,64840860
+33,17,Bills,78286836
+33,18,Bills,88282275
+33,19,Bills,93491829
+33,20,Bills,105358613
+33,21,Bills,121634782
+33,22,Bills,124423634
+33,23,Bills,131389408
+33,24,Bills,152046359
+33,25,Bills,169222802
+33,26,Bills,168343616
+33,27,Bills,172595131
+33,28,Bills,190002269
+33,29,Bills,187420104
+33,30,Bills,187247305
+33,31,Bills,194854047
+33,32,Bills,202202501
+33,33,Bills,204578607
+33,34,Bills,198168067
+34,12,Bills,4247882
+34,13,Bills,5917433
+34,14,Bills,6126336
+34,15,Bills,5402025
+34,16,Bills,5840799
+34,17,Bills,6981950
+34,18,Bills,7764248
+34,19,Bills,7847037
+34,20,Bills,8366841
+34,21,Bills,9854273
+34,22,Bills,9662996
+34,23,Bills,9563661
+34,24,Bills,10391543
+34,25,Bills,11957468
+34,26,Bills,11785368
+34,27,Bills,11604501
+34,28,Bills,12696604
+34,29,Bills,12983865
+34,30,Bills,12732437
+34,31,Bills,12588948
+34,32,Bills,12883179
+34,33,Bills,13632986
+34,34,Bills,13089833
+35,12,Bills,25635970
+35,13,Bills,36102795
+35,14,Bills,39116796
+35,15,Bills,34629128
+35,16,Bills,36139836
+35,17,Bills,43931757
+35,18,Bills,52520673
+35,19,Bills,54136987
+35,20,Bills,59058589
+35,21,Bills,67203833
+35,22,Bills,72883447
+35,23,Bills,75785796
+35,24,Bills,84631995
+35,25,Bills,95733729
+35,26,Bills,100285771
+35,27,Bills,100854212
+35,28,Bills,109081452
+35,29,Bills,111962112
+35,30,Bills,114519341
+35,31,Bills,113921300
+35,32,Bills,119448284
+35,33,Bills,123212798
+35,34,Bills,122289437

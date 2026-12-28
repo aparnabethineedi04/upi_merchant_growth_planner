@@ -1,0 +1,21 @@
+list_made_in,list_name,payments_per_new_merchant_day,low,high,payments_per_merchant_day_at_the_end,payments_growth,list_order
+2022 Q3,Payments per merchant,1.0631,-0.5796,2.7058,16.025,2.4194,0
+2022 Q3,Users per merchant,0.62,-0.4538,1.6937,12.7964,2.7837,1
+2022 Q3,Most users,0.5582,-0.4693,1.5858,9.539,2.5023,2
+2022 Q3,Fastest growth,-0.0801,-0.8088,0.6486,7.4924,3.6831,3
+2023 Q1,Payments per merchant,1.3251,-0.26,2.9102,16.1154,1.8037,0
+2023 Q1,Users per merchant,0.7965,-0.3232,1.9162,12.6266,2.1005,1
+2023 Q1,Most users,0.2699,-0.7136,1.2534,9.2156,1.8653,2
+2023 Q1,Fastest growth,0.301,-0.3038,0.9057,6.5501,3.1113,3
+2023 Q3,Payments per merchant,1.7849,0.234,3.3359,16.1451,1.1628,0
+2023 Q3,Users per merchant,0.8505,-0.1794,1.8803,12.5044,1.4287,1
+2023 Q3,Most users,0.4821,-0.4639,1.4282,9.2205,1.2136,2
+2023 Q3,Fastest growth,0.286,-0.2186,0.7906,6.8718,2.0598,3
+2024 Q1,Payments per merchant,1.8563,0.3143,3.3984,16.1279,0.8164,0
+2024 Q1,Users per merchant,-0.2593,-1.3163,0.7978,12.1948,0.9077,1
+2024 Q1,Most users,1.2622,0.3662,2.1583,9.1079,0.862,2
+2024 Q1,Fastest growth,0.4087,-0.2528,1.0701,7.2989,1.0548,3
+2024 Q3,Payments per merchant,2.3134,0.156,4.4708,16.2831,0.5267,0
+2024 Q3,Users per merchant,0.2454,-1.2227,1.7135,12.0608,0.5895,1
+2024 Q3,Most users,0.5075,-0.5834,1.5983,8.9992,0.5402,2
+2024 Q3,Fastest growth,0.5442,-0.3488,1.4372,7.0053,0.6796,3
